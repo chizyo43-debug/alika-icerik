@@ -230,7 +230,7 @@
    "soru": 500,
    "not": 10,
    "reviewStatus": "ai-verified",
-   "sha256": "32ee1e434eaea99f0404738fd368c63e6b99c883784368562bf6419d9888b2b2"
+   "sha256": "ee73e6b553083e7c03de4c2a91016199b750df8ec36f0a0b45ec199032c0dcb6"
   },
   {
    "yol": "turkiye/5-sinif/sosyal-bilgiler/1-donem-a-birlikte-yasamak-evimiz-dunya.jsonl",
@@ -538,7 +538,7 @@
    "soru": 450,
    "not": 9,
    "reviewStatus": "ai-verified",
-   "sha256": "c60ee7902056c3f0ac7bf5830425de77c3ee6eaf5e9662e89e5911770a80d44d"
+   "sha256": "be49460ef12be27ec204537da61acdfabb87eb58930fd54a5f81f0d911eccfb8"
   },
   {
    "yol": "turkiye/6-sinif/matematik/matematik-6-1-donem-b-istatistik.jsonl",
