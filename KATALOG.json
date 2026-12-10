@@ -2416,6 +2416,609 @@
    "soru": 600,
    "reviewStatus": "pending",
    "sha256": "e647745ec30fd1e44c025d2bd1722b9a123ebb10ab271f5ff4688c886876d756"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y6-dik.jsonl",
+   "paketId": "tr-ilk-y6-dik",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    6,
+    6
+   ],
+   "sinif": 1,
+   "ders": "Dikkat ve Veri",
+   "baslik": "Dikkat ve Veri (6+ yaş)",
+   "soru": 50,
+   "not": 2,
+   "reviewStatus": "ai-verified",
+   "sha256": "15e6055333f338119a0aacea04224e79bab53bde12a825a6e00f475304409c80"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y6-dil.jsonl",
+   "paketId": "tr-ilk-y6-dil",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    6,
+    6
+   ],
+   "sinif": 1,
+   "ders": "Dil ve Okuma",
+   "baslik": "Dil ve Okuma (6+ yaş)",
+   "soru": 50,
+   "not": 2,
+   "reviewStatus": "ai-verified",
+   "sha256": "99fa662b7c6729915129996dc28890a36cf8c35809e09967f11c00a8b24ffa18"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y6-hay.jsonl",
+   "paketId": "tr-ilk-y6-hay",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    6,
+    6
+   ],
+   "sinif": 1,
+   "ders": "Hayat ve Doğa",
+   "baslik": "Hayat ve Doğa (6+ yaş)",
+   "soru": 50,
+   "not": 2,
+   "reviewStatus": "ai-verified",
+   "sha256": "ee8182a70b7d00701c013c2723ad7053481a0a0203daed2a1f5c283f527a363e"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y6-man.jsonl",
+   "paketId": "tr-ilk-y6-man",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    6,
+    6
+   ],
+   "sinif": 1,
+   "ders": "Mantık ve Örüntü",
+   "baslik": "Mantık ve Örüntü (6+ yaş)",
+   "soru": 50,
+   "not": 2,
+   "reviewStatus": "ai-verified",
+   "sha256": "acce6010f53bcf8c6c83cc135b77808c9296a451de413c2021898b994a07807d"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y6-oku1.jsonl",
+   "paketId": "tr-ilk-y6-oku1",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    6,
+    6
+   ],
+   "sinif": 1,
+   "ders": "Dil ve Okuma",
+   "baslik": "İlk okuma 1: 1. grup: a, n, e, t, i, l (6+ yaş)",
+   "soru": 50,
+   "not": 2,
+   "reviewStatus": "ai-verified",
+   "sha256": "82dfc2808060850769b9aa42d8c9c76d7ad7fbb5b45fc1d47ed83e3b21c905d4"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y6-oku2.jsonl",
+   "paketId": "tr-ilk-y6-oku2",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    6,
+    6
+   ],
+   "sinif": 1,
+   "ders": "Dil ve Okuma",
+   "baslik": "İlk okuma 2: 1. ve 2. grup: a, n, e, t, i, l, o, k, u, r, ı, m (6+ yaş)",
+   "soru": 50,
+   "not": 2,
+   "reviewStatus": "ai-verified",
+   "sha256": "17f9aed9bea16ed24d6f0724b1b9d7de531a7f8e922bab240bbfd14781fadfce"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y6-oku3.jsonl",
+   "paketId": "tr-ilk-y6-oku3",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    6,
+    6
+   ],
+   "sinif": 1,
+   "ders": "Dil ve Okuma",
+   "baslik": "İlk okuma 3: 3. ve 4. harf grubu (6+ yaş)",
+   "soru": 50,
+   "not": 2,
+   "reviewStatus": "ai-verified",
+   "sha256": "6c6be5411fa068bd52d92f2fac00f1165607114e39a8373d5a15923557aec3d9"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y6-oku4.jsonl",
+   "paketId": "tr-ilk-y6-oku4",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    6,
+    6
+   ],
+   "sinif": 1,
+   "ders": "Dil ve Okuma",
+   "baslik": "İlk okuma 4: bütün harfler; 5. grup: p, h, v, ğ, f, j (6+ yaş)",
+   "soru": 49,
+   "not": 2,
+   "reviewStatus": "ai-verified",
+   "sha256": "5112014818b4ce62fce3a920fa6328c54345d3ab12b3c145e0e152db1d9a9f42"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y6-say.jsonl",
+   "paketId": "tr-ilk-y6-say",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    6,
+    6
+   ],
+   "sinif": 1,
+   "ders": "Sayı ve İşlem",
+   "baslik": "Sayı ve İşlem (6+ yaş)",
+   "soru": 50,
+   "not": 2,
+   "reviewStatus": "ai-verified",
+   "sha256": "45b1f93b48e5584394c1ca991e75f11a16d61efe83799cfc7d099c81933b276c"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y6-uza.jsonl",
+   "paketId": "tr-ilk-y6-uza",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    6,
+    6
+   ],
+   "sinif": 1,
+   "ders": "Şekil ve Uzay",
+   "baslik": "Şekil ve Uzay (6+ yaş)",
+   "soru": 50,
+   "not": 2,
+   "reviewStatus": "ai-verified",
+   "sha256": "31d95c1b0f779571217065a66393ff83093a577b2cc2e9fc2f1511222a629e88"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y7-dik.jsonl",
+   "paketId": "tr-ilk-y7-dik",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    7,
+    7
+   ],
+   "sinif": 2,
+   "ders": "Dikkat ve Veri",
+   "baslik": "Dikkat ve Veri (7+ yaş)",
+   "soru": 50,
+   "not": 1,
+   "reviewStatus": "ai-verified",
+   "sha256": "7f0cb89f573c02561086ca1483a094e06c88d7750f15d2ed55f764557638943d"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y7-dil.jsonl",
+   "paketId": "tr-ilk-y7-dil",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    7,
+    7
+   ],
+   "sinif": 2,
+   "ders": "Dil ve Okuma",
+   "baslik": "Dil ve Okuma (7+ yaş)",
+   "soru": 50,
+   "not": 1,
+   "reviewStatus": "ai-verified",
+   "sha256": "6666651f89561cdb34f57400230da268a54aed558fc2dca59cba48cdc3d8c255"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y7-hay.jsonl",
+   "paketId": "tr-ilk-y7-hay",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    7,
+    7
+   ],
+   "sinif": 2,
+   "ders": "Hayat ve Doğa",
+   "baslik": "Hayat ve Doğa (7+ yaş)",
+   "soru": 50,
+   "not": 1,
+   "reviewStatus": "ai-verified",
+   "sha256": "82ec09409563d18dbb4e7246eb78b88d4218c8c32fed6ad0b8754389f0429176"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y7-man.jsonl",
+   "paketId": "tr-ilk-y7-man",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    7,
+    7
+   ],
+   "sinif": 2,
+   "ders": "Mantık ve Örüntü",
+   "baslik": "Mantık ve Örüntü (7+ yaş)",
+   "soru": 50,
+   "not": 1,
+   "reviewStatus": "ai-verified",
+   "sha256": "06a9e7effad123719cbf9e8e3637550728496504e1546fe89b014a57b02bfc13"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y7-say.jsonl",
+   "paketId": "tr-ilk-y7-say",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    7,
+    7
+   ],
+   "sinif": 2,
+   "ders": "Sayı ve İşlem",
+   "baslik": "Sayı ve İşlem (7+ yaş)",
+   "soru": 50,
+   "not": 1,
+   "reviewStatus": "ai-verified",
+   "sha256": "486448fb30cfbd04bd9056f1e22be422d103b79fc1dbdf55383d793f99607da3"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y7-uza.jsonl",
+   "paketId": "tr-ilk-y7-uza",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    7,
+    7
+   ],
+   "sinif": 2,
+   "ders": "Şekil ve Uzay",
+   "baslik": "Şekil ve Uzay (7+ yaş)",
+   "soru": 50,
+   "not": 1,
+   "reviewStatus": "ai-verified",
+   "sha256": "9774c3fee399b92431c776a9e082e30c94a9859867de42ceefe702bfd3c6b89c"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y8-dik.jsonl",
+   "paketId": "tr-ilk-y8-dik",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    8,
+    8
+   ],
+   "sinif": 3,
+   "ders": "Dikkat ve Veri",
+   "baslik": "Dikkat ve Veri (8+ yaş)",
+   "soru": 50,
+   "not": 1,
+   "reviewStatus": "ai-verified",
+   "sha256": "dc018fe1a70973c3486e70b610e9c1ca8cb5135ee642257d508e043eebf8826b"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y8-dil.jsonl",
+   "paketId": "tr-ilk-y8-dil",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    8,
+    8
+   ],
+   "sinif": 3,
+   "ders": "Dil ve Okuma",
+   "baslik": "Dil ve Okuma (8+ yaş)",
+   "soru": 50,
+   "not": 1,
+   "reviewStatus": "ai-verified",
+   "sha256": "99172e59007659ac884d0e200d12b6ef761c4ce7838316ba45809c6819d7b9e4"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y8-hay.jsonl",
+   "paketId": "tr-ilk-y8-hay",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    8,
+    8
+   ],
+   "sinif": 3,
+   "ders": "Hayat ve Doğa",
+   "baslik": "Hayat ve Doğa (8+ yaş)",
+   "soru": 50,
+   "not": 1,
+   "reviewStatus": "ai-verified",
+   "sha256": "7ad7001d794345888c428d876367108bef31200ca5f29b3b7c9458b824174f6b"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y8-man.jsonl",
+   "paketId": "tr-ilk-y8-man",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    8,
+    8
+   ],
+   "sinif": 3,
+   "ders": "Mantık ve Örüntü",
+   "baslik": "Mantık ve Örüntü (8+ yaş)",
+   "soru": 50,
+   "not": 1,
+   "reviewStatus": "ai-verified",
+   "sha256": "d385aad184aeb335b079d28658af3dee1072b96884719c73c348b2130fa0302d"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y8-say.jsonl",
+   "paketId": "tr-ilk-y8-say",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    8,
+    8
+   ],
+   "sinif": 3,
+   "ders": "Sayı ve İşlem",
+   "baslik": "Sayı ve İşlem (8+ yaş)",
+   "soru": 50,
+   "not": 1,
+   "reviewStatus": "ai-verified",
+   "sha256": "aa50a2e0bbe6cdd54451945e3264cefe8ec11b0612cc48d8ec5143c9d8d1524a"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y8-uza.jsonl",
+   "paketId": "tr-ilk-y8-uza",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    8,
+    8
+   ],
+   "sinif": 3,
+   "ders": "Şekil ve Uzay",
+   "baslik": "Şekil ve Uzay (8+ yaş)",
+   "soru": 50,
+   "not": 1,
+   "reviewStatus": "ai-verified",
+   "sha256": "f9427f26b2c762991eb197935be88f934fd3135c40a1f1b87db4746ebbee2b9d"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y9-dik.jsonl",
+   "paketId": "tr-ilk-y9-dik",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    9,
+    9
+   ],
+   "sinif": 4,
+   "ders": "Dikkat ve Veri",
+   "baslik": "Dikkat ve Veri (9+ yaş)",
+   "soru": 50,
+   "not": 1,
+   "reviewStatus": "ai-verified",
+   "sha256": "54a029d2e10323576576791e38775eb1d6b90cb76ee5d3af9af23d9d686e50b6"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y9-dil.jsonl",
+   "paketId": "tr-ilk-y9-dil",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    9,
+    9
+   ],
+   "sinif": 4,
+   "ders": "Dil ve Okuma",
+   "baslik": "Dil ve Okuma (9+ yaş)",
+   "soru": 50,
+   "not": 1,
+   "reviewStatus": "ai-verified",
+   "sha256": "dfe718ce3a8c0c916bf81c2e1377661035789893831027cb5c8cef499e82f12b"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y9-hay.jsonl",
+   "paketId": "tr-ilk-y9-hay",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    9,
+    9
+   ],
+   "sinif": 4,
+   "ders": "Hayat ve Doğa",
+   "baslik": "Hayat ve Doğa (9+ yaş)",
+   "soru": 50,
+   "not": 1,
+   "reviewStatus": "ai-verified",
+   "sha256": "e04976cf72f58f6b37cb1eb37c5ad24985ca3818a05043b77e9172d4cafc4377"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y9-man.jsonl",
+   "paketId": "tr-ilk-y9-man",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    9,
+    9
+   ],
+   "sinif": 4,
+   "ders": "Mantık ve Örüntü",
+   "baslik": "Mantık ve Örüntü (9+ yaş)",
+   "soru": 50,
+   "not": 1,
+   "reviewStatus": "ai-verified",
+   "sha256": "1d2bedee11bcd0a5c13d53a5e4f55b5eb76d6cea6fc98b9fb8c5f284c040d636"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y9-say.jsonl",
+   "paketId": "tr-ilk-y9-say",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    9,
+    9
+   ],
+   "sinif": 4,
+   "ders": "Sayı ve İşlem",
+   "baslik": "Sayı ve İşlem (9+ yaş)",
+   "soru": 50,
+   "not": 1,
+   "reviewStatus": "ai-verified",
+   "sha256": "102fbc805f1de4c7589bad56ebcad89372e04a07529fc0a2089b5fbc17452640"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y9-uza.jsonl",
+   "paketId": "tr-ilk-y9-uza",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    9,
+    9
+   ],
+   "sinif": 4,
+   "ders": "Şekil ve Uzay",
+   "baslik": "Şekil ve Uzay (9+ yaş)",
+   "soru": 50,
+   "not": 1,
+   "reviewStatus": "ai-verified",
+   "sha256": "9d15c29d9c77e8c21ffa63ec046d7337e26f6b7be6a2c223e8353ffe0cffe4cb"
+  },
+  {
+   "yol": "ilkokul/bilsem/ilk-bilsem.jsonl",
+   "paketId": "tr-ilk-bilsem",
+   "tur": "bilsem",
+   "lang": "tr",
+   "yas": [
+    6,
+    9
+   ],
+   "sinif": null,
+   "ders": "Düşünme Becerileri",
+   "baslik": "BİLSEM tarzı düşünme soruları (6–9 yaş)",
+   "soru": 200,
+   "not": 8,
+   "reviewStatus": "ai-verified",
+   "sha256": "75ad9d760bfaee727bf9aae5573a930774737e5cc22f1f5b1d6dbbb0259af209"
+  },
+  {
+   "yol": "ilkokul/ses/ilk-y6-dik-ses.zip",
+   "paketId": "tr-ilk-y6-dik",
+   "tur": "narration",
+   "yas": [
+    6,
+    6
+   ],
+   "dosya": 145,
+   "sha256": "3ec2eb3bc622256040f8b979b7104dfc1e3d3170772bd04473b8d0463b0b37e9"
+  },
+  {
+   "yol": "ilkokul/ses/ilk-y6-dil-ses.zip",
+   "paketId": "tr-ilk-y6-dil",
+   "tur": "narration",
+   "yas": [
+    6,
+    6
+   ],
+   "dosya": 222,
+   "sha256": "7632ee720ba9764564e8beda7c0c47c02fd35241c52b8496ca0b076329e76f07"
+  },
+  {
+   "yol": "ilkokul/ses/ilk-y6-hay-ses.zip",
+   "paketId": "tr-ilk-y6-hay",
+   "tur": "narration",
+   "yas": [
+    6,
+    6
+   ],
+   "dosya": 262,
+   "sha256": "3a5b82eb46b39d214d9b05b7f42235d60a8fb10e88fd6e924979ce22dffe3d87"
+  },
+  {
+   "yol": "ilkokul/ses/ilk-y6-man-ses.zip",
+   "paketId": "tr-ilk-y6-man",
+   "tur": "narration",
+   "yas": [
+    6,
+    6
+   ],
+   "dosya": 190,
+   "sha256": "75e4b3c0a36c33a1a9efa0d3d9f0a9f8b853e5acdca5bcf89680bcc3d4fa9437"
+  },
+  {
+   "yol": "ilkokul/ses/ilk-y6-oku1-ses.zip",
+   "paketId": "tr-ilk-y6-oku1",
+   "tur": "narration",
+   "yas": [
+    6,
+    6
+   ],
+   "dosya": 100,
+   "sha256": "d0b7506531aaacdaea87ae1f84dd5b5daac4daaa3c92f484672ea5fb934c8c85"
+  },
+  {
+   "yol": "ilkokul/ses/ilk-y6-oku2-ses.zip",
+   "paketId": "tr-ilk-y6-oku2",
+   "tur": "narration",
+   "yas": [
+    6,
+    6
+   ],
+   "dosya": 100,
+   "sha256": "aa29bc9205bbd753caeaf7e4e9fef2d73028c423957497e4797a38a88b6f2151"
+  },
+  {
+   "yol": "ilkokul/ses/ilk-y6-oku3-ses.zip",
+   "paketId": "tr-ilk-y6-oku3",
+   "tur": "narration",
+   "yas": [
+    6,
+    6
+   ],
+   "dosya": 100,
+   "sha256": "63dbd7c065d494750ce468db80da1b8b91993740b576e4bb78383c7fcf675aa6"
+  },
+  {
+   "yol": "ilkokul/ses/ilk-y6-oku4-ses.zip",
+   "paketId": "tr-ilk-y6-oku4",
+   "tur": "narration",
+   "yas": [
+    6,
+    6
+   ],
+   "dosya": 98,
+   "sha256": "613ea361cf115f679d7f87bc5c7554e63fb3a57409b4877dd1568983be60d28f"
+  },
+  {
+   "yol": "ilkokul/ses/ilk-y6-say-ses.zip",
+   "paketId": "tr-ilk-y6-say",
+   "tur": "narration",
+   "yas": [
+    6,
+    6
+   ],
+   "dosya": 173,
+   "sha256": "85600608d118c60652c8f6f26436fa174502e4f632454fabf6add094efae4b82"
+  },
+  {
+   "yol": "ilkokul/ses/ilk-y6-uza-ses.zip",
+   "paketId": "tr-ilk-y6-uza",
+   "tur": "narration",
+   "yas": [
+    6,
+    6
+   ],
+   "dosya": 163,
+   "sha256": "12067a18db792a28d92f4885edaaa2fde41b0adc18e430290b1ab2160c70c3a8"
   }
  ]
 }
