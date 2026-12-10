@@ -1630,7 +1630,7 @@
    "soru": 350,
    "not": 7,
    "reviewStatus": "ai-verified",
-   "sha256": "29bc71d39e6e3d6507370f490417e4049cb2eeb5ddabf2205eb2ec648e154b71"
+   "sha256": "9db31c35633bb14825e3196dd5c00b889bfd15db6ea811cea12ce07ede62376b"
   },
   {
    "yol": "turkiye/8-sinif/turkce/turkce-8-1-donem-b.jsonl",
@@ -1644,7 +1644,7 @@
    "soru": 350,
    "not": 7,
    "reviewStatus": "ai-verified",
-   "sha256": "09a4520481251a2d3976c94e47e9e9099c1e172555b837c272d615d877847140"
+   "sha256": "0e82e9d749f17956e282f55e5c1b62b3b1be4e359f2b41e4211d91ee3400d62c"
   },
   {
    "yol": "turkiye/8-sinif/turkce/turkce-8-2-donem-a.jsonl",
@@ -1658,7 +1658,7 @@
    "soru": 350,
    "not": 7,
    "reviewStatus": "ai-verified",
-   "sha256": "e79378b9436fd2ab9ce50da9a2a1c2fe8ecd040daa742b82cc5ff66862e273f8"
+   "sha256": "82154657bd805837bc91202d2bc8ee71795c3af496ef98eefbac989305ab0ed7"
   },
   {
    "yol": "turkiye/8-sinif/turkce/turkce-8-2-donem-b.jsonl",
@@ -1672,7 +1672,7 @@
    "soru": 350,
    "not": 7,
    "reviewStatus": "ai-verified",
-   "sha256": "cedd2c5d1a5d340ebd52d51b12f68ca5bfa484c9b98262f5b2b8a5bc40136fd5"
+   "sha256": "443cec308ee1d24ee8a3c2205fd88734236e5299d4ccc341f5e497af4aeed2e6"
   },
   {
    "yol": "japonya/7-sinif/eigo/eigo-7-1.jsonl",
