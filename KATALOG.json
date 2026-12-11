@@ -314,7 +314,7 @@
    "soru": 200,
    "not": 4,
    "reviewStatus": "ai-verified",
-   "sha256": "832970a1fe90dfa915164f1c1563c2b89e8dad55fc9778dfda0eb98f0740aeae"
+   "sha256": "8c7128ddc715811aac67f1a46aa28ae90e1c52d3b4899d563ff04b56a0935b38"
   },
   {
    "yol": "turkiye/5-sinif/turkce/5-sinif-turkce-2-donem-a-gelenek-iletisim.jsonl",
@@ -566,7 +566,7 @@
    "soru": 400,
    "not": 8,
    "reviewStatus": "ai-verified",
-   "sha256": "eb57a32a9c0ea04d1e8b857141bdb25bef68b0ebba1ee4d343400dc073d3c704"
+   "sha256": "5595d7c3be838a94863ae069ba78ba6b0458e7b77f7f452392f1e464e60f9cc7"
   },
   {
    "yol": "turkiye/6-sinif/matematik/matematik-6-2-donem-b-geometrik-nicelikler.jsonl",
@@ -1028,7 +1028,7 @@
    "soru": 300,
    "not": 6,
    "reviewStatus": "ai-verified",
-   "sha256": "47ab37f53cb53bcf73a6da1b2c212e0bcb5a87ed0cf1d5508446dd40f1d8e7b0"
+   "sha256": "17ab8857d307c508fcfec5e9fae359c5b825d959f90c77fe64144e0606909133"
   },
   {
    "yol": "turkiye/7-sinif/matematik/matematik-7-1-donem-b-cisimler.jsonl",
@@ -1042,7 +1042,7 @@
    "soru": 400,
    "not": 8,
    "reviewStatus": "ai-verified",
-   "sha256": "c30e15a7b2cd81c6e3865418e0abcd31f14b7d2fbc41ea7a8252e8b4cba68e79"
+   "sha256": "7b271920b6057309f57a957399acb91710e0df9895fe457896923b34ac6bb0b1"
   },
   {
    "yol": "turkiye/7-sinif/matematik/matematik-7-1-donem-c-istatistik-donusum.jsonl",
@@ -1056,7 +1056,7 @@
    "soru": 350,
    "not": 7,
    "reviewStatus": "ai-verified",
-   "sha256": "c17d12c2c0c2f298e738de575104bee45195c9cbf8be25ee2c779c0a88518129"
+   "sha256": "163be8149eb4b23a91d718c4961fc1594113212602a30cf0e5d033187c15bc8a"
   },
   {
    "yol": "turkiye/7-sinif/matematik/matematik-7-1-donem-d-ucgen.jsonl",
@@ -1224,7 +1224,7 @@
    "soru": 200,
    "not": 4,
    "reviewStatus": "ai-verified",
-   "sha256": "13b741fd47c27a0f9d1438c7b3db49877b43c703f862d19432a32b1e62577703"
+   "sha256": "5b1e0b48bf37e2747ce61191b25ecd56b5223a1331854ab6101a22f9e39d1ebc"
   },
   {
    "yol": "turkiye/7-sinif/turkce/turkce-7-2-donem-a-sanat-okuma.jsonl",
@@ -1588,7 +1588,7 @@
    "soru": 350,
    "not": 7,
    "reviewStatus": "ai-verified",
-   "sha256": "7af957105539bd1bd6a01cde4ae1a149e0471d23f2eb8b7f323ab7af75a8f529"
+   "sha256": "347f683fc7a033f3a204900c19c445bdd5ebd5b71bc33fa776d3a80fd339bc5e"
   },
   {
    "yol": "turkiye/8-sinif/teknoloji-ve-tasarim/teknoloji-ve-tasarim-8-1-donem.jsonl",
