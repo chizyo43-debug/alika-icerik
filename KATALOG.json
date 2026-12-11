@@ -2500,7 +2500,7 @@
    "soru": 50,
    "not": 2,
    "reviewStatus": "ai-verified",
-   "sha256": "82dfc2808060850769b9aa42d8c9c76d7ad7fbb5b45fc1d47ed83e3b21c905d4"
+   "sha256": "f7abf5055c7c78581698606b75e19f7425d256f2cba11d174ac3d6a8644173ba"
   },
   {
    "yol": "ilkokul/yas/ilk-y6-oku2.jsonl",
@@ -2517,7 +2517,7 @@
    "soru": 50,
    "not": 2,
    "reviewStatus": "ai-verified",
-   "sha256": "17f9aed9bea16ed24d6f0724b1b9d7de531a7f8e922bab240bbfd14781fadfce"
+   "sha256": "3f095dc017acd77719955abdb74fae6100f4edfae0e1056b83f6e7f4722852de"
   },
   {
    "yol": "ilkokul/yas/ilk-y6-oku3.jsonl",
@@ -2534,7 +2534,7 @@
    "soru": 50,
    "not": 2,
    "reviewStatus": "ai-verified",
-   "sha256": "6c6be5411fa068bd52d92f2fac00f1165607114e39a8373d5a15923557aec3d9"
+   "sha256": "70306ee9d8eaec9fa88e59e60a2c4cbe3a8bc4fc475d806f7275367b584709fc"
   },
   {
    "yol": "ilkokul/yas/ilk-y6-oku4.jsonl",
@@ -2551,7 +2551,7 @@
    "soru": 49,
    "not": 2,
    "reviewStatus": "ai-verified",
-   "sha256": "5112014818b4ce62fce3a920fa6328c54345d3ab12b3c145e0e152db1d9a9f42"
+   "sha256": "dbb7e5f58f1723966c948a80cbee24bc868cfdc9f573e32025d7de28644198c9"
   },
   {
    "yol": "ilkokul/yas/ilk-y6-say.jsonl",
