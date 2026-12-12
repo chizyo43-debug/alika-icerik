@@ -2449,7 +2449,7 @@
    "soru": 50,
    "not": 2,
    "reviewStatus": "ai-verified",
-   "sha256": "99fa662b7c6729915129996dc28890a36cf8c35809e09967f11c00a8b24ffa18"
+   "sha256": "3e0c98a2c73373af0692f07d5e4b0178819610489d9d75aeea20006fc3d700b3"
   },
   {
    "yol": "ilkokul/yas/ilk-y6-hay.jsonl",
@@ -2500,7 +2500,7 @@
    "soru": 50,
    "not": 2,
    "reviewStatus": "ai-verified",
-   "sha256": "f7abf5055c7c78581698606b75e19f7425d256f2cba11d174ac3d6a8644173ba"
+   "sha256": "bdd936fa7ed931fb3c41d07d4b0fba503ec9a45ece678817d8192616a2912d3f"
   },
   {
    "yol": "ilkokul/yas/ilk-y6-oku2.jsonl",
@@ -2517,7 +2517,7 @@
    "soru": 50,
    "not": 2,
    "reviewStatus": "ai-verified",
-   "sha256": "3f095dc017acd77719955abdb74fae6100f4edfae0e1056b83f6e7f4722852de"
+   "sha256": "360cd2b79fca54b19117b6703adc85226827717ab88b7e521b199935183fabe0"
   },
   {
    "yol": "ilkokul/yas/ilk-y6-oku3.jsonl",
@@ -2534,7 +2534,7 @@
    "soru": 50,
    "not": 2,
    "reviewStatus": "ai-verified",
-   "sha256": "70306ee9d8eaec9fa88e59e60a2c4cbe3a8bc4fc475d806f7275367b584709fc"
+   "sha256": "6b559257b529040c6f9303adbb24e8eb8658f82f4c3e020cc5ccaa9ccda8666a"
   },
   {
    "yol": "ilkokul/yas/ilk-y6-oku4.jsonl",
@@ -2551,7 +2551,7 @@
    "soru": 49,
    "not": 2,
    "reviewStatus": "ai-verified",
-   "sha256": "dbb7e5f58f1723966c948a80cbee24bc868cfdc9f573e32025d7de28644198c9"
+   "sha256": "b35020541a283ce9fdb5702a5156ae882d330c185f64c080b9157695923efee3"
   },
   {
    "yol": "ilkokul/yas/ilk-y6-say.jsonl",
@@ -2919,7 +2919,7 @@
     6
    ],
    "dosya": 145,
-   "sha256": "3ec2eb3bc622256040f8b979b7104dfc1e3d3170772bd04473b8d0463b0b37e9"
+   "sha256": "aef221c87492551fc21dec41364d0b95653eefe74914a9cb34ecef9696bbd954"
   },
   {
    "yol": "ilkokul/ses/ilk-y6-dil-ses.zip",
@@ -2930,7 +2930,7 @@
     6
    ],
    "dosya": 222,
-   "sha256": "7632ee720ba9764564e8beda7c0c47c02fd35241c52b8496ca0b076329e76f07"
+   "sha256": "3e6fb6c97e34a8e0b0685d6d11db07234003dc70b85a229f185f4792c1b42f25"
   },
   {
    "yol": "ilkokul/ses/ilk-y6-hay-ses.zip",
@@ -2941,7 +2941,7 @@
     6
    ],
    "dosya": 262,
-   "sha256": "3a5b82eb46b39d214d9b05b7f42235d60a8fb10e88fd6e924979ce22dffe3d87"
+   "sha256": "86c9aeb7e23ca2ead7b9c34c3a06f5f69c4e47312a636c247e16a41b4123a331"
   },
   {
    "yol": "ilkokul/ses/ilk-y6-man-ses.zip",
@@ -2952,7 +2952,7 @@
     6
    ],
    "dosya": 190,
-   "sha256": "75e4b3c0a36c33a1a9efa0d3d9f0a9f8b853e5acdca5bcf89680bcc3d4fa9437"
+   "sha256": "3829eba44f2627ae363119f67afd67522a5a5cb4a1d1940db7f78d2a4b39cec5"
   },
   {
    "yol": "ilkokul/ses/ilk-y6-oku1-ses.zip",
@@ -2963,7 +2963,7 @@
     6
    ],
    "dosya": 100,
-   "sha256": "d0b7506531aaacdaea87ae1f84dd5b5daac4daaa3c92f484672ea5fb934c8c85"
+   "sha256": "80f8827522c1791ee00c4fc2a3f36c1d8c07970cf70e6b5d51a588d38fae2353"
   },
   {
    "yol": "ilkokul/ses/ilk-y6-oku2-ses.zip",
@@ -2974,7 +2974,7 @@
     6
    ],
    "dosya": 100,
-   "sha256": "aa29bc9205bbd753caeaf7e4e9fef2d73028c423957497e4797a38a88b6f2151"
+   "sha256": "1b4b483aa7266a58f9757aea51017e2f19bcc8f3ff713b4912c37859f5005bf8"
   },
   {
    "yol": "ilkokul/ses/ilk-y6-oku3-ses.zip",
@@ -2985,7 +2985,7 @@
     6
    ],
    "dosya": 100,
-   "sha256": "63dbd7c065d494750ce468db80da1b8b91993740b576e4bb78383c7fcf675aa6"
+   "sha256": "a4c8fda3b1861a10da0ac1557844773ce52959bd34ad5475406bd389d1a57573"
   },
   {
    "yol": "ilkokul/ses/ilk-y6-oku4-ses.zip",
@@ -2996,7 +2996,7 @@
     6
    ],
    "dosya": 98,
-   "sha256": "613ea361cf115f679d7f87bc5c7554e63fb3a57409b4877dd1568983be60d28f"
+   "sha256": "0c17ece0968dea1011289bc30ed017e9361f75baa06432669c69c0eed9b3ee89"
   },
   {
    "yol": "ilkokul/ses/ilk-y6-say-ses.zip",
@@ -3007,7 +3007,7 @@
     6
    ],
    "dosya": 173,
-   "sha256": "85600608d118c60652c8f6f26436fa174502e4f632454fabf6add094efae4b82"
+   "sha256": "9842cc0211b0477ca1ca976669210fa4dff146a2ddcf9e26de92a03fbf16bb91"
   },
   {
    "yol": "ilkokul/ses/ilk-y6-uza-ses.zip",
@@ -3018,7 +3018,7 @@
     6
    ],
    "dosya": 163,
-   "sha256": "12067a18db792a28d92f4885edaaa2fde41b0adc18e430290b1ab2160c70c3a8"
+   "sha256": "047df3db5c74a1da1d76ae2937126e557d33e648ed9d11c682c504569b691f3d"
   }
  ]
 }
