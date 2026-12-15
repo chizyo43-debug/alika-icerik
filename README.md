@@ -117,9 +117,10 @@ ve «Tabloyu tamamla» (75). Sorular 24 ailede B1–B6 basamaklarına dizilidir.
 
 ## İlkokul yaş paketleri ve BİLSEM
 
-`ilkokul/yas/`: 6, 7, 8 ve 9+ yaş için 28 paket, 1.399 soru. Her yaşta altı beceri alanı vardır (Sayı ve İşlem,
+`ilkokul/yas/`: 6, 7, 8 ve 9+ yaş için 46 paket, 2.299 soru. Her yaşta altı beceri alanı vardır (Sayı ve İşlem,
 Şekil ve Uzay, Dikkat ve Veri, Mantık ve Örüntü, Dil ve Okuma, Hayat ve Doğa); 6+ yaşta Dil ve Okuma'ya ek olarak harf
 gruplarına göre dört ilk okuma paketi (OKU1–4) vardır. Kaynak: MEB ilkokul TYMM programları (1–4. sınıf).
+7+, 8+ ve 9+ yaşta her alanın 50 soruluk ikinci paketi de vardır (ör. `ilk-y7-say2`).
 
 - Yaş seçimi uygulamada yapılır (`setup_wizard.primary_age`, 6–9; 9 = 9 yaş ve üstü). Paket başlığındaki `ageBand`
   [alt, üst) aralığıdır; `KATALOG.json`'daki `yas` [en küçük, en büyük] yaştır (ör. 6+ paketi `[6, 6]`). Her paketin
@@ -134,7 +135,9 @@ gruplarına göre dört ilk okuma paketi (OKU1–4) vardır. Kaynak: MEB ilkokul
   `visualChoice`'tadır; uygulama bu soruları çizer) ve `bilinen-bulgular.json`'dadır.
 - Kimlikler: paket `tr-ilk-y6-dik`, kayıtlar `tr-ilk-y6-dik-q001` / `-n001` (eski taslak kimliği `sourceRecordId`'de).
 - İnceleme: `ai-verified` (bağımsız kör AI incelemesi + Claude doğrulaması; karar belgesi hash'i `provenance`'ta),
-  `humanReviewed: false`. Yaş yerleşimi editoryaldir, çocuklarla denenmedi (`agePlacement: editorial-not-child-validated`).
+  `humanReviewed: false`. İkinci paketler (`…2`) ayrı bir Claude oturumunda üretildi ve başka bir Claude oturumunda
+  denetlendi; bağımsız kör inceleme yapılmadı (paket `disclosure` alanında yazar).
+  Yaş yerleşimi editoryaldir, çocuklarla denenmedi (`agePlacement: editorial-not-child-validated`).
 - Uygulama: yaş seçimi, sesli soru ve ilkokul soru süzgeci gerektirir; site kataloğu `requirements.primary` ile ister.
 
 ## Program
