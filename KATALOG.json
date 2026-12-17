@@ -314,7 +314,7 @@
    "soru": 200,
    "not": 4,
    "reviewStatus": "ai-verified",
-   "sha256": "8c7128ddc715811aac67f1a46aa28ae90e1c52d3b4899d563ff04b56a0935b38"
+   "sha256": "235cfcc1937db9a78db5c6d59843b19d19f1f882fc8b278f548f7e86653f09d0"
   },
   {
    "yol": "turkiye/5-sinif/turkce/5-sinif-turkce-2-donem-a-gelenek-iletisim.jsonl",
@@ -1252,7 +1252,7 @@
    "soru": 200,
    "not": 4,
    "reviewStatus": "ai-verified",
-   "sha256": "c056a931d91aca41968d5329c1eaf51731623ea83873f2078ab17e43c1ffbc8a"
+   "sha256": "7920d28bb1b3481f563f18a94b60b7c5b91b15a0198abd615ab1ec87c44525ef"
   },
   {
    "yol": "turkiye/8-sinif/din-kulturu-ve-ahlak-bilgisi/din-kulturu-ve-ahlak-bilgisi-8-1-donem.jsonl",
