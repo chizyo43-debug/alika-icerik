@@ -1,6 +1,6 @@
 # LGS 2027 Fen Bilimleri — tam paket denetimi
 
-17 Aralık 2026. Kullanıcı onayı: LGS 2027 Fen paketindeki 200 sorunun denetimi ve doğrulanmış toplu düzeltmelerin yayını. Kaynak: v11; önerilen sürüm: v12. Düzeltme taslağı SHA-256: `9e3fa72cb2c6f839bcc91b2c1098bd192ad6a1d6e61347433782041df2d2e96c`.
+17 Aralık 2026. Kullanıcı onayı: LGS 2027 Fen paketindeki 200 sorunun denetimi ve doğrulanmış toplu düzeltmelerin yayını. Kaynak: v11; önerilen sürüm: v12. Düzeltme taslağı SHA-256: `c8215c267710e3151e3093ff8ebcac8ee2b54158ab3bd773a2539a04b3e0edf4`.
 
 On denemede 200 soru denetlendi. Soru ve not kimlikleri ile doğru seçenek sıraları korunmuştur. Önceden onaylanmış iki çizim, bu değişiklik kapsamında yeniden değiştirilmemiştir. İnceleme yapay zekâ ile yapılmıştır; insan incelemesi değildir.
 
