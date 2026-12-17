@@ -1476,7 +1476,7 @@
    "soru": 200,
    "not": 7,
    "reviewStatus": "ai-verified",
-   "sha256": "794365ed473587c97c3e31e7d12748ef83267bdc4899b98fa697a5f2670fe03b"
+   "sha256": "bf3ff6805a244cb98b8fd1a77e21c8adbddc13ff9d7bb7610463e4dfe834aef3"
   },
   {
    "yol": "turkiye/8-sinif/lgs-2027/lgs-2027-ingilizce.jsonl",
@@ -1532,7 +1532,7 @@
    "soru": 200,
    "not": 8,
    "reviewStatus": "ai-verified",
-   "sha256": "e983d9b73a0611c1ea76351947cf74dc93252bcd1895ea8cd22d8f2df5ab29c1"
+   "sha256": "1df132f98740589a4f99a2d8e93ce31e7135ff7cefde4168c1c0ff178c810c1b"
   },
   {
    "yol": "turkiye/8-sinif/matematik/matematik-8-1-donem-a.jsonl",
