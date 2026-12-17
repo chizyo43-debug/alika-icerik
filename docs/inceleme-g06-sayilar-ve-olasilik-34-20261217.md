@@ -53,4 +53,6 @@ Dokuz konu başlığında 450 soru tarandı. Soru ve not kimlikleri ile doğru s
 - `m6-t03.draft.m6-t03.fig.27.056`: Deney kaydının sayıları erişilebilir metne eklendi.
 - `m6-t03.draft.m6-t03.fig.28.067`: Deney kaydının sayıları erişilebilir metne eklendi.
 
+Dört soru kökündeki olumsuz sözcükler mevcut yayın kuralına uygun olarak altı çizili gösterilir; onaylı metin ve cevaplar değişmez.
+
 Kaynak: onaylanan v12 taslağı ve canlı paket.
