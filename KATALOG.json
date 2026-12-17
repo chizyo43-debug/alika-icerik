@@ -384,7 +384,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "9c0cfb9b3414dcc78eef7aa06b92cffbc558b212cfe9a341957d5a3e4da07378"
+   "sha256": "e3caf1cf52da54f30ae304f0b3051be4cebbc23b4622f6045b603d1370027da5"
   },
   {
    "yol": "turkiye/6-sinif/din-kulturu/din-kulturu-6-2-donem.jsonl",
@@ -496,7 +496,7 @@
    "soru": 300,
    "not": 6,
    "reviewStatus": "ai-verified",
-   "sha256": "8ccca954c1fb0f7094cd95f02464f480a798d5418967b2e152aa006d9a654c3c"
+   "sha256": "d7e8f36088ee173cd0966e9d66cbe1a2e804a16dd39a8531851f5e92b33ad685"
   },
   {
    "yol": "turkiye/6-sinif/ingilizce/ingilizce-6-2-donem-a-neighbourhood-world.jsonl",
@@ -706,7 +706,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "2692e6da65135ac6beb221bbba6352a7c25db52b6cc2a1569cd343fbe196b739"
+   "sha256": "b9e0f007b4db2db52a33810aa8ee539f43d720fa8f3412a4799d15f2a44abb95"
   },
   {
    "yol": "turkiye/7-sinif/din-kulturu-ve-ahlak-bilgisi/din-kulturu-ve-ahlak-bilgisi-7-2-donem.jsonl",
@@ -846,7 +846,7 @@
    "soru": 350,
    "not": 7,
    "reviewStatus": "ai-verified",
-   "sha256": "30057fed3b68860e0df12ab96cda439abcc01e8855475ea90c694bcc53425402"
+   "sha256": "cf175e270a02a6e08e9b375c3d42ce1b00e8187f8a9c70562bab48f8605c23ec"
   },
   {
    "yol": "turkiye/7-sinif/lgs-2028/lgs-2028-din-kulturu-ve-ahlak-bilgisi.jsonl",
@@ -860,7 +860,7 @@
    "soru": 50,
    "not": 5,
    "reviewStatus": "ai-verified",
-   "sha256": "68fdae0ad0013226620f04d942aa27c4259c4004e70715bc0676ddc6c1eb47f9"
+   "sha256": "1aa5645747925b6954134b71a27870e414aca0f13464e6e272e681ce7a7cc39f"
   },
   {
    "yol": "turkiye/7-sinif/lgs-2028/lgs-2028-fen-bilimleri.jsonl",
@@ -888,7 +888,7 @@
    "soru": 50,
    "not": 10,
    "reviewStatus": "ai-verified",
-   "sha256": "3ae074e8a27f8eaae77cd570bb6849783208535ccf947422f716e16cc229e2e6"
+   "sha256": "b4dd1a3bbaa96903730bfc22f43264dca8d5ac5d0f63725467f49f4124931b28"
   },
   {
    "yol": "turkiye/7-sinif/lgs-2028/lgs-2028-matematik.jsonl",
@@ -1000,7 +1000,7 @@
    "soru": 48,
    "not": 6,
    "reviewStatus": "ai-verified",
-   "sha256": "15792c8736b25d0ea98ffbaaff2e99ffe2b44b1135e53d3bff715c5474955707"
+   "sha256": "3e171c5938fff6d16d0726aa82ab558e2e8b4b6491029350fe07511104a8088d"
   },
   {
    "yol": "turkiye/7-sinif/lgs-2028-unite-setleri/lgs-2028-unite-setleri-turkce.jsonl",
@@ -1322,7 +1322,7 @@
    "soru": 500,
    "not": 10,
    "reviewStatus": "ai-verified",
-   "sha256": "df5e600838b10ec4b5b8c29c9a447e4bae30e910e1bb4daee976bdc37b6f6701"
+   "sha256": "1fda752cc74e7afa9387e0c1be307eb5b04c1ae1a83ee2562f4e54ebdd8a4e7f"
   },
   {
    "yol": "turkiye/8-sinif/fen-bilimleri/fen-bilimleri-8-2-donem-b.jsonl",
@@ -1378,7 +1378,7 @@
    "soru": 500,
    "not": 10,
    "reviewStatus": "ai-verified",
-   "sha256": "4c1421f1e2c04178cb9618a216ca27fd931baaa9135220fa0f161ed24c2e50a1"
+   "sha256": "c477be2d5b3f81e7f197d14480236e58ad57e7d0eec25652030a75238f8207ac"
   },
   {
    "yol": "turkiye/8-sinif/ingilizce/ingilizce-8-2-donem-b.jsonl",
@@ -1392,7 +1392,7 @@
    "soru": 150,
    "not": 3,
    "reviewStatus": "ai-verified",
-   "sha256": "2ba5de792790fc4fe89d452c944cab5102ba252b2a669d3532ae2f8476292ab1"
+   "sha256": "4c8784837f06c0c12a7a32622f535c975397bc3b445e5503a6931deefb5daf26"
   },
   {
    "yol": "turkiye/8-sinif/inkilap-tarihi/inkilap-tarihi-8-1-donem-a.jsonl",
@@ -1420,7 +1420,7 @@
    "soru": 300,
    "not": 6,
    "reviewStatus": "ai-verified",
-   "sha256": "b5c7a19f4d67490a9e32af77fcd55bd3b5e3669d3a814a97abce38bc2c32446f"
+   "sha256": "8fdf851a3471c89978df4bf97d48aa1ae9f495950b9365a0f1f8b78cf7b9527c"
   },
   {
    "yol": "turkiye/8-sinif/inkilap-tarihi/inkilap-tarihi-8-2-donem-a.jsonl",
@@ -1490,7 +1490,7 @@
    "soru": 100,
    "not": 9,
    "reviewStatus": "ai-verified",
-   "sha256": "ba52989dd03cd5b2ba93fa7b690a0ccc7e480900fc57fc99fd1f89d2268748df"
+   "sha256": "a71b7ce1c41fa33aa8ee9177679355e4137516d262ac6a1e1e18570f1340ff5d"
   },
   {
    "yol": "turkiye/8-sinif/lgs-2027/lgs-2027-inkilap-tarihi.jsonl",
@@ -1588,7 +1588,7 @@
    "soru": 350,
    "not": 7,
    "reviewStatus": "ai-verified",
-   "sha256": "347f683fc7a033f3a204900c19c445bdd5ebd5b71bc33fa776d3a80fd339bc5e"
+   "sha256": "d6ab57db0c09e0270a5ff31b64408767a3d4622b4ec43d44d1f8e2f25b3961b4"
   },
   {
    "yol": "turkiye/8-sinif/teknoloji-ve-tasarim/teknoloji-ve-tasarim-8-1-donem.jsonl",
