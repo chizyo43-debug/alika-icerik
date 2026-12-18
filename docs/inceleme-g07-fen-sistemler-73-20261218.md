@@ -1,0 +1,237 @@
+# 7. sınıf Fen Bilimleri: Sistemler — onaylı 73 düzeltme
+
+18 Aralık 2026. Kullanıcı onayı: 7. sınıf Fen Bilimleri: Sistemler paketindeki taslakta gösterilen 73 düzeltme ve 144 görsel veya tablo metninin yayını. Kaynak: v8; yeni sürüm: v9. Düzeltme taslağı SHA-256: `708d061dae55545a9fb23703fc9fcda7d5750530954a1d45199dc1fd77d61fb0`.
+
+Dokuz konu başlığında 450 soru tarandı. Soru ve not kimlikleri ile doğru seçenek sıraları korunmuştur. 25 çizim ve 144 görsel veya tablo açıklaması güncellendi. Düzeltilen 450 soruluk taslak gerçek Windows kaynak kodu içe aktarıcısında ve soru önizleme ekranında doğrulandı. Dokuz konu notu korunmuştur. İnceleme yapay zekâ ile yapılmıştır; insan incelemesi değildir.
+
+- `tr.g07.fen.f7-t09.q004`: Anüsten hemen önceki bölümün kalın bağırsağın son bölümü olduğu belirtildi.
+- `tr.g07.fen.f7-t09.q015`: Besinin kendisi yerine sindirimle açığa çıkan besin öğeleri ve emilim bölgesi belirtildi.
+- `tr.g07.fen.f7-t09.q018`: Anüs ile dışkının geçici olarak biriktiği rektum ayrıldı.
+- `tr.g07.fen.f7-t09.q023`: Fiziksel sindirimde besinin kimyasal yapısının değişmediği ifade edildi.
+- `tr.g07.fen.f7-t09.q025`: Karıştırma ile kimyasal parçalanma daha açık ayrıldı.
+- `tr.g07.fen.f7-t09.q028`: Tükürükle temasın tek başına kimyasal parçalanma kanıtı olmadığı açıklandı.
+- `tr.g07.fen.f7-t09.q031`: Safranın üretildiği ve geçici olarak saklandığı yer ayrıldı.
+- `tr.g07.fen.f7-t09.q033`: Organ kutuları ve salgı okları daha yüksek kontrastla çizildi.
+- `tr.g07.fen.f7-t09.q034`: Safranın enzim olmadığı ve damlacıkların oluşumunun fiziksel süreç olduğu belirtildi.
+- `tr.g07.fen.f7-t09.q035`: Organ kutuları ve salgı okları daha yüksek kontrastla çizildi.
+- `tr.g07.fen.f7-t09.q038`: Emilen suyun çoğu ile kalın bağırsakta emilen kalan su ayrıldı.
+- `tr.g07.fen.f7-t09.q039`: Organ kutuları ve salgı okları daha yüksek kontrastla çizildi.
+- `tr.g07.fen.f7-t09.q040`: Emilim, yalnız kana geçen maddelerle sınırlandırılmadı.
+- `tr.g07.fen.f7-t09.q047`: Modelin bilgisi ve ölçmediği şey doğal dille ifade edildi.
+- `tr.g07.fen.f7-t10.q004`: Ambalaj bütünlüğü ile saklama koşulu birlikte gözetildi.
+- `tr.g07.fen.f7-t10.q005`: Son tüketim tarihi ile tavsiye edilen tüketim tarihi karıştırılmasın diye gerekçe eklendi.
+- `tr.g07.fen.f7-t10.q006`: El temizliği önerisi somut ve kısa yazıldı.
+- `tr.g07.fen.f7-t10.q015`: Hazırlayan kurum ve tarihin yalnız ilk değerlendirme ölçütü olduğu belirtildi.
+- `tr.g07.fen.f7-t10.q045`: Herkes için aynı sonucun garanti edilmediği vurgulandı.
+- `tr.g07.fen.f7-t11.q002`: Bilekte doğrudan hissedilen nabız ile kalbin pompalama işlevi ayrıldı.
+- `tr.g07.fen.f7-t11.q009`: Damarın kendisi ile kılcal damar düzeyindeki alışveriş ayrıldı.
+- `tr.g07.fen.f7-t11.q016`: Atardamar adının ölçütü oksijen değil akış yönüdür.
+- `tr.g07.fen.f7-t11.q021`: Gidiş ve dönüş okları organlara kadar uzatıldı; dönüş kesikli çizgiyle de ayrılıyor. Yinelenen ok kaldırıldı.
+- `tr.g07.fen.f7-t11.q022`: Özet yolun kalbin aynı bölümüne dönüş anlamına gelmediği açıklandı.
+- `tr.g07.fen.f7-t11.q023`: Gidiş ve dönüş okları organlara kadar uzatıldı; dönüş kesikli çizgiyle de ayrılıyor. Yinelenen ok kaldırıldı.
+- `tr.g07.fen.f7-t11.q024`: Gidiş ve dönüş okları organlara kadar uzatıldı; dönüş kesikli çizgiyle de ayrılıyor. Yinelenen ok kaldırıldı.
+- `tr.g07.fen.f7-t11.q025`: Büyük dolaşımın kalpte başlangıcı ile dönüşü belirtildi.
+- `tr.g07.fen.f7-t11.q026`: Gidiş ve dönüş okları organlara kadar uzatıldı; dönüş kesikli çizgiyle de ayrılıyor. Yinelenen ok kaldırıldı.
+- `tr.g07.fen.f7-t11.q028`: İki turun kapalı dolaşım yolunun parçaları olduğu açıklandı.
+- `tr.g07.fen.f7-t11.q029`: Gidiş ve dönüş okları organlara kadar uzatıldı; dönüş kesikli çizgiyle de ayrılıyor. Yinelenen ok kaldırıldı.
+- `tr.g07.fen.f7-t11.q031`: Gidiş ve dönüş okları organlara kadar uzatıldı; dönüş kesikli çizgiyle de ayrılıyor. Yinelenen ok kaldırıldı.
+- `tr.g07.fen.f7-t11.q033`: Gidiş ve dönüş okları organlara kadar uzatıldı; dönüş kesikli çizgiyle de ayrılıyor. Yinelenen ok kaldırıldı.
+- `tr.g07.fen.f7-t11.q036`: Gidiş ve dönüş okları organlara kadar uzatıldı; dönüş kesikli çizgiyle de ayrılıyor. Yinelenen ok kaldırıldı.
+- `tr.g07.fen.f7-t11.q039`: Gidiş ve dönüş okları organlara kadar uzatıldı; dönüş kesikli çizgiyle de ayrılıyor. Yinelenen ok kaldırıldı.
+- `tr.g07.fen.f7-t11.q044`: Plazma tanımı ve taşıdığı çözünmüş maddeler açıklandı.
+- `tr.g07.fen.f7-t12.q019`: Gerekçenin kan bileşenlerine duyulan ihtiyaçla bağı kuruldu.
+- `tr.g07.fen.f7-t12.q023`: Alıntı başındaki gereksiz boşluk düzeltildi.
+- `tr.g07.fen.f7-t12.q031`: Toplama, test ve uygun bileşenlerin hastanelere gönderilmesi açıklandı.
+- `tr.g07.fen.f7-t13.q008`: Neden-sonuç ile gözlenen ilişki birbirinden ayrıldı.
+- `tr.g07.fen.f7-t13.q039`: Uzman görüşü ile dayanak olan araştırma sonuçları karşılaştırıldı.
+- `tr.g07.fen.f7-t14.q001`: Yolun burun boşluğundan sonraki basitleştirilmiş basamağı soruldu.
+- `tr.g07.fen.f7-t14.q014`: Soluk borusunun havayı bronşlara ilettiği ve akciğere oradan ulaşıldığı açıklandı.
+- `tr.g07.fen.f7-t14.q018`: Soluk borusu ile gaz değişiminin gerçekleştiği kesecikler ayrıldı.
+- `tr.g07.fen.f7-t14.q020`: Bir organın sırasından görevinin çıkarılmadığı, gaz değişiminin yeri belirtildi.
+- `tr.g07.fen.f7-t14.q021`: Üst üste çizilmiş oklar kaldırıldı; her ok gerçek başlangıç ve bitiş kutusuna bağlandı.
+- `tr.g07.fen.f7-t14.q024`: Alınan ve verilen havada iki gazın da bulunduğu açıklandı.
+- `tr.g07.fen.f7-t14.q025`: Üst üste çizilmiş oklar kaldırıldı; her ok gerçek başlangıç ve bitiş kutusuna bağlandı.
+- `tr.g07.fen.f7-t14.q035`: Düzeltilecek okun model etiketi olduğu açıkça belirtildi.
+- `tr.g07.fen.f7-t14.q038`: Üst üste çizilmiş oklar kaldırıldı; her ok gerçek başlangıç ve bitiş kutusuna bağlandı.
+- `tr.g07.fen.f7-t15.q007`: Dumana maruz kalmamak için izin veya bildirim adımının beklenmediği belirtildi.
+- `tr.g07.fen.f7-t15.q026`: Kaynağa yeniden erişebilmek için adres bilgisi eklendi.
+- `tr.g07.fen.f7-t15.q032`: Damgalamayan gerekçe ve bağımlılığın çeşitli etkenlerle ilişkisi korundu.
+- `tr.g07.fen.f7-t16.q001`: Böbreklerin vücudun iki yanında değil, omurganın iki yanında olduğu belirtildi.
+- `tr.g07.fen.f7-t16.q003`: İki üst bağlantı aynı biçimde; kesenin tek çıkışı kesikli çizgiyle de ayrılıyor.
+- `tr.g07.fen.f7-t16.q005`: Üretra ile üreterin yönleri anlatımda ayrıldı.
+- `tr.g07.fen.f7-t16.q007`: Üreterin kanal olarak adlandırılmasıyla kök daha doğru kuruldu.
+- `tr.g07.fen.f7-t16.q009`: İki üst bağlantı aynı biçimde; kesenin tek çıkışı kesikli çizgiyle de ayrılıyor.
+- `tr.g07.fen.f7-t16.q014`: İki üst bağlantı aynı biçimde; kesenin tek çıkışı kesikli çizgiyle de ayrılıyor.
+- `tr.g07.fen.f7-t16.q021`: İki üst bağlantı aynı biçimde; kesenin tek çıkışı kesikli çizgiyle de ayrılıyor.
+- `tr.g07.fen.f7-t16.q022`: İki üst bağlantı aynı biçimde; kesenin tek çıkışı kesikli çizgiyle de ayrılıyor.
+- `tr.g07.fen.f7-t16.q023`: İki üst bağlantı aynı biçimde; kesenin tek çıkışı kesikli çizgiyle de ayrılıyor.
+- `tr.g07.fen.f7-t16.q025`: İki üst bağlantı aynı biçimde; kesenin tek çıkışı kesikli çizgiyle de ayrılıyor.
+- `tr.g07.fen.f7-t16.q027`: İki üst bağlantı aynı biçimde; kesenin tek çıkışı kesikli çizgiyle de ayrılıyor.
+- `tr.g07.fen.f7-t16.q029`: İki üst bağlantı aynı biçimde; kesenin tek çıkışı kesikli çizgiyle de ayrılıyor.
+- `tr.g07.fen.f7-t16.q030`: İki üst bağlantı aynı biçimde; kesenin tek çıkışı kesikli çizgiyle de ayrılıyor.
+- `tr.g07.fen.f7-t16.q033`: Ürenin karaciğerde oluştuğu, böbrekle atıldığı ayrıldı.
+- `tr.g07.fen.f7-t16.q034`: Sindirim atıklarının uzaklaştırılması ile metabolik boşaltım ayrıldı.
+- `tr.g07.fen.f7-t16.q041`: Böbreğin yalnız süzme değil, gereken maddeleri geri alma işlevi de açıklanıyor.
+- `tr.g07.fen.f7-t16.q049`: Hazırlanan idrarın vücuttan hangi yolla ayrıldığı açıklandı.
+- `tr.g07.fen.f7-t17.q003`: Su ihtiyacının yaş, hareket ve ortamla değişebildiği; tek kesin miktar yazılmadığı belirtildi.
+- `tr.g07.fen.f7-t17.q007`: İdrar rengi üzerinden kesin tanı iddiası ve uzmana başvuru ayrıldı.
+- `tr.g07.fen.f7-t17.q020`: Araştırma rehberiyle kişisel tıbbi değerlendirme ayrıldı.
+- `tr.g07.fen.f7-t17.q049`: Kaynakla desteklenmemiş sağlık iddiasının panoda gerçek gibi sunulmaması açıklandı.
+
+## Ortak etiketler
+
+- `f7-t09.draft.f7-t09.q033.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t09.draft.f7-t09.q035.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t09.draft.f7-t09.q039.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t11.f.42`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t11.f.48`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t11.f.54`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t11.f.60`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t11.f.78`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t11.f.84`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t11.f.90`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t11.f.99`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t11.f.108`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t14.q021.audit.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t14.q025.audit.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t14.q038.audit.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t16.q003.audit.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t16.q009.audit.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t16.q014.audit.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t16.q021.audit.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t16.q022.audit.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t16.q023.audit.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t16.q025.audit.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t16.q027.audit.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t16.q029.audit.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t16.q030.audit.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t09.draft.f7-t09.q001.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t09.draft.f7-t09.q003.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t09.draft.f7-t09.q006.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t09.draft.f7-t09.q009.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t09.draft.f7-t09.q013.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t09.draft.f7-t09.q017.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t10.fig.0021`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t10.fig.0028`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t10.fig.0037`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t10.fig.0046`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t10.fig.0053`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t10.fig.0062`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t10.fig.0069`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t10.fig.0076`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t10.fig.0083`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t10.fig.0090`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t10.fig.0099`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t10.fig.0106`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t10.fig.0115`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t10.fig.0122`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t10.fig.0129`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t11.f.18`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t11.f.24`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t11.f.30`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t11.f.36`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t11.f.119`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t11.f.127`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t11.f.133`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t11.f.145`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t12.fig.q002.alt.0006`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t12.fig.q007.alt.0014`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t12.fig.q012.alt.0019`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t12.fig.q016.alt.0027`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t12.fig.q020.alt.0032`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t12.fig.q023.alt.0042`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t12.fig.q026.alt.0050`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t12.fig.q029.alt.0062`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t12.fig.q032.alt.0070`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t12.fig.q035.alt.0078`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t12.fig.q037.alt.0086`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t12.fig.q039.alt.0091`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t12.fig.q040.alt.0101`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t12.fig.q043.alt.0111`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t12.fig.q048.alt.0119`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t12.fig.q050.alt.0124`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t13.fig.q003.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t13.fig.q005.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t13.fig.q007.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t13.fig.q008.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t13.fig.q022.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t13.fig.q024.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t13.fig.q025.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t13.fig.q027.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t13.fig.q029.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t13.fig.q032.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t13.fig.q033.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t13.fig.q035.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t13.fig.q037.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t13.fig.q039.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t13.fig.q042.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t13.fig.q043.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t13.fig.q045.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t13.fig.q047.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t13.fig.q048.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t13.fig.q050.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t14.fig-011`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t14.fig-014`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t14.fig-019`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t14.fig-023`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t14.fig-030`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t14.fig-041`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t14.fig-047`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t14.fig-051`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t14.fig-058`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t14.fig-059`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t14.fig-068`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t14.fig-073`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t14.fig-078`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t14.fig-079`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t14.fig-085`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t14.fig-088`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t14.fig-097`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t14.fig-105`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t14.fig-112`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t15.fig.q004.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t15.fig.q007.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t15.fig.q012.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t15.fig.q015.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t15.fig.q018.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t15.fig.q022.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t15.fig.q025.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t15.fig.q027.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t15.fig.q030.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t15.fig.q031.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t15.fig.q034.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t15.fig.q036.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t15.fig.q039.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t15.fig.q041.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t15.fig.q044.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t15.fig.q047.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t15.fig.q049.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t15.fig.q050.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t16.f.other.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t17.q005.fig.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t17.q006.fig.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t17.q012.fig.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t17.q015.fig.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t17.q017.fig.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t17.q023.fig.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t17.q025.fig.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t17.q029.fig.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t17.q030.fig.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t17.q033.fig.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t17.q035.fig.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t17.q038.fig.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t17.q040.fig.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t17.q044.fig.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t17.q046.fig.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t17.q048.fig.alt`: Çizim etiketi veya alternatif metin güncellendi.
+
+Kaynak: onaylanan v8 taslağı ve canlı paket.
+
+## İçerik doğrulama kaynakları
+
+- [Sindirim](https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works)
+- [Kalp ve dolaşım](https://www.nhlbi.nih.gov/health/heart)
+- [Kalbin bölümleri](https://www.nhlbi.nih.gov/health/heart/anatomy)
+- [Böbrek ve idrar sistemi](https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work)
+- [Gıda tarihleri](https://guvenilirgida.tarimorman.gov.tr/Haber/Detay/17236)
+- [Kan bağışı](https://www.kanver.org/EKutuphane/sss)
