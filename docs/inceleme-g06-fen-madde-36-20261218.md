@@ -1,0 +1,111 @@
+# 6. sınıf Fen Bilimleri: Madde — onaylı 36 düzeltme
+
+18 Aralık 2026. Kullanıcı onayı: 6. sınıf Fen Bilimleri: Madde paketindeki taslakta gösterilen 36 düzeltme ve 64 görsel veya tablo metninin yayını. Kaynak: v7; yeni sürüm: v8. Düzeltme taslağı SHA-256: `2c0ce633de10684226008b6da4c0b3f54723620635574796aa21183a11649e97`.
+
+Altı konu başlığında 300 soru tarandı. Soru ve not kimlikleri ile doğru seçenek sıraları korunmuştur. 10 çizim ve 64 görsel veya tablo açıklaması güncellendi. Düzeltilen 300 soruluk taslak gerçek Windows kaynak kodu içe aktarıcısında ve soru önizleme ekranında doğrulandı. Altı konu notu korunmuştur. İnceleme yapay zekâ ile yapılmıştır; insan incelemesi değildir.
+
+- `tr.g06.fen.f6-t20.q003`: Eksik tamlama düzeltildi.
+- `tr.g06.fen.f6-t20.q016`: Sıvı seviyesinden genleşme çıkarımı için hacim koşulları belirtiliyor.
+- `tr.g06.fen.f6-t20.q022`: Mekanik boyut değişiminin geri dönmesi daha açık ifade edildi.
+- `tr.g06.fen.f6-t20.q026`: Genleşme boşluğunun sınırları iki kılavuz çizgiyle ray uçlarına bağlandı.
+- `tr.g06.fen.f6-t20.q031`: Çubuğun sabit ve hareketli uçları ile aralığın yeri açıklandı.
+- `tr.g06.fen.f6-t20.q045`: Soyut “tahminin koşulsuzluğunu çürütmek” yerine karşı örnek açıklandı.
+- `tr.g06.fen.f6-t21.q005`: Tanecik türünün değişmediği açıkça belirtildi.
+- `tr.g06.fen.f6-t21.q015`: Erimenin 33 °C kaydında sürdüğü, tam başlama anının kaydedilmediği ayrıldı.
+- `tr.g06.fen.f6-t21.q025`: Isıtma koşulu belirtilerek süre farkının örnek miktarıyla karşılaştırılması anlamlı kılındı.
+- `tr.g06.fen.f6-t21.q027`: Kap sınırları ve su seviyesi ayrıldı; iki termometre ucunun konumu kontrastlı gösterildi.
+- `tr.g06.fen.f6-t21.q050`: Kuramsal beklenti ile eksik deney kaydı ayrıldı.
+- `tr.g06.fen.f6-t22.q004`: Yer değiştirme ölçümü için katının tamamen batabileceği belirtildi.
+- `tr.g06.fen.f6-t22.q005`: Hacmin asıl birimi, kayıt hatasından önce biliniyor.
+- `tr.g06.fen.f6-t22.q009`: Ölçüm seviyeleri ölçek çizgilerinden ayrıldı, katı cismin kenarı belirginleştirildi.
+- `tr.g06.fen.f6-t22.q010`: Ölçüm seviyeleri ölçek çizgilerinden ayrıldı, katı cismin kenarı belirginleştirildi.
+- `tr.g06.fen.f6-t22.q028`: Eşit bölmenin kütle ve hacmi yarılaması için homojen katı, eş hacim ve madde kaybı olmaması belirtildi.
+- `tr.g06.fen.f6-t22.q042`: Aday hacimler ve yoğunluklar şık sırasına doğru bağlandı.
+- `tr.g06.fen.f6-t22.q043`: Ölçüm seviyeleri ölçek çizgilerinden ayrıldı, katı cismin kenarı belirginleştirildi.
+- `tr.g06.fen.f6-t22.q044`: İki ayrı örneğin ölçüm sonucunu ifade eden cümle sadeleştirildi.
+- `tr.g06.fen.f6-t22.q047`: İlk işlemin yoğunluk birimi korunarak ikinci hesaba geçildi.
+- `tr.g06.fen.f6-t23.q012`: Üstünlüğün kap biçimine değil eş hacimdeki kütleye dayandığı belirtildi.
+- `tr.g06.fen.f6-t23.q021`: Hangi sıvıların karışmadığı ve taşma olmaması belirtildi.
+- `tr.g06.fen.f6-t23.q026`: Yüzey çizgisi A’nın içinden izleniyor; A, B ve C’nin sınırları belirginleştirildi.
+- `tr.g06.fen.f6-t23.q027`: Yüzey çizgisi A’nın içinden izleniyor; A, B ve C’nin sınırları belirginleştirildi.
+- `tr.g06.fen.f6-t23.q037`: Hipotezde “daha büyük” karşılaştırması açıkça iki cisimle sınırlandı.
+- `tr.g06.fen.f6-t23.q045`: İlk sıvıda dengede askıda kalma ve iki sıvıda çözünmeme koşulları açıklandı.
+- `tr.g06.fen.f6-t23.q047`: Yoğunluğun yağın lavaboya dökülmemesinin nedeni olmadığı açıklandı.
+- `tr.g06.fen.f6-t24.q013`: Kayıp kütlenin donmadan değil, sıvı suyun kaptan çıkmasından kaynaklandığı belirtildi.
+- `tr.g06.fen.f6-t24.q026`: Su yüzeyi kesikli çizgiyle buzun üzerinden izlenebilir hale getirildi.
+- `tr.g06.fen.f6-t24.q035`: Buz ve sıvı bölgelerinin çakışması giderildi; ayırıcı çizgi eklendi.
+- `tr.g06.fen.f6-t24.q048`: Soru kökündeki olumsuz yüklem AliKa biçim kuralına göre vurgulandı.
+- `tr.g06.fen.f6-t24.q049`: Buzun nerede oluştuğu ve nerede kalabildiği ayrıldı.
+- `tr.g06.fen.f6-t25.q007`: Açık teknenin dış hacminde hangi hava bölümünün sayıldığı açıklandı.
+- `tr.g06.fen.f6-t25.q018`: Yüklü tekne aynı su çizgisine göre daha fazla gömülecek biçimde çizildi.
+- `tr.g06.fen.f6-t25.q025`: Su girişinin yüzmeyi neden bozduğu, malzeme yoğunluğuna bağlanmadan açıklandı.
+- `tr.g06.fen.f6-t25.q045`: Çizim ölçeği ile fiziksel taşıma kapasitesi ayrıldı.
+
+## Ortak etiketler
+
+- `f6-t25.f6.t25.q018.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t20.f6.t20.q003.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t20.f6.t20.q009.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t20.f6.t20.q010.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t20.f6.t20.q011.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t20.f6.t20.q017.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t20.f6.t20.q018.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t20.f6.t20.q019.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t20.f6.t20.q035.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t20.f6.t20.q036.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t20.f6.t20.q043.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t21.f6.t21.q009.l013`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t21.f6.t21.q010.l023`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t21.f6.t21.q011.l033`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t21.f6.t21.q017.l048`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t21.f6.t21.q018.l058`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t21.f6.t21.q019.l066`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t21.f6.t21.q026.l075`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t21.f6.t21.q035.l099`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t21.f6.t21.q036.l106`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t21.f6.t21.q043.l113`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t21.f6.t21.q044.l117`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t22.f6.t22.label.015`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t22.f6.t22.label.021`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t22.f6.t22.label.063`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t22.f6.t22.label.069`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t22.f6.t22.label.076`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t22.f6.t22.label.084`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t22.f6.t22.label.091`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t22.f6.t22.label.099`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t22.f6.t22.label.106`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t22.f6.t22.label.112`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t22.f6.t22.label.137`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t23.f6.t23.q001.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t23.f6.t23.q009.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t23.f6.t23.q010.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t23.f6.t23.q011.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t23.f6.t23.q035.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t23.f6.t23.q036.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t23.f6.t23.q043.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t23.f6.t23.q044.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t24.f6.t24.q001.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t24.f6.t24.q002.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t24.f6.t24.q003.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t24.f6.t24.q009.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t24.f6.t24.q010.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t24.f6.t24.q011.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t24.f6.t24.q017.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t24.f6.t24.q018.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t24.f6.t24.q019.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t24.f6.t24.q027.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t24.f6.t24.q043.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t25.f6.t25.q001.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t25.f6.t25.q003.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t25.f6.t25.q009.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t25.f6.t25.q010.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t25.f6.t25.q011.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t25.f6.t25.q019.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t25.f6.t25.q026.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t25.f6.t25.q027.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t25.f6.t25.q035.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t25.f6.t25.q036.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t25.f6.t25.q043.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f6-t25.f6.t25.q044.alt`: Çizim etiketi veya alternatif metin güncellendi.
+
+Kaynak: onaylanan v7 taslağı ve canlı paket.
