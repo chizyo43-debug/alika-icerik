@@ -1,0 +1,206 @@
+# 7. sınıf Fen Bilimleri: Uzay ve Kuvvet — onaylı 46 düzeltme
+
+18 Aralık 2026. Kullanıcı onayı: 7. sınıf Fen Bilimleri: Uzay ve Kuvvet paketindeki taslakta gösterilen 46 düzeltme ve 141 görsel veya tablo metninin yayını. Kaynak: v10; yeni sürüm: v11. Düzeltme taslağı SHA-256: `9b70bf5b01074c56fc915dae53a0629a48b06e7e2fcd0381183b01783a30b8fe`.
+
+Sekiz konu başlığında 400 soru tarandı. Soru ve not kimlikleri ile doğru seçenek sıraları korunmuştur. 14 çizim ve 141 görsel veya tablo açıklaması güncellendi. Düzeltilen 400 soruluk taslak gerçek Windows kaynak kodu içe aktarıcısında ve soru önizleme ekranında doğrulandı. Sekiz konu notu korunmuştur. İnceleme yapay zekâ ile yapılmıştır; insan incelemesi değildir.
+
+- `tr.g07.fen.f7-t01.q011`: Her yapay uydunun veri topladığı izlenimi verilmeden ortak işlev belirtildi.
+- `tr.g07.fen.f7-t01.q020`: Gözlem uydusu kapsamı yer gözlemine daraltıldı.
+- `tr.g07.fen.f7-t01.q031`: Yer teleskoplarının atmosfer içinde, uzay teleskoplarının atmosferin yoğun katmanlarının ötesinde çalışması açıklandı.
+- `tr.g07.fen.f7-t01.q037`: Gözlemin tek başına nedeni kesin kanıtlamaması düzeltildi.
+- `tr.g07.fen.f7-t01.q044`: Fırlatma tarihi Türkiye saatiyle belirtildi.
+- `tr.g07.fen.f7-t02.q008`: Modelin güvenilirliği, amaca ilişkin işlevlerin gösterilmesi olarak açıklandı.
+- `tr.g07.fen.f7-t02.q038`: Dürbünün iki gözlem kanalının aynı hedefe bakması yaş düzeyinde ifade edildi.
+- `tr.g07.fen.f7-t03.q010`: Uzay atığı sınıflamasının yapay ve işlevsiz cisimleri kapsadığı belirtildi.
+- `tr.g07.fen.f7-t03.q027`: Daha çok kayıt gerekçesi, küçük parçaların gerçekten saptandığı durumdan ayrıldı.
+- `tr.g07.fen.f7-t04.q007`: İki yolun bulutsu kökeni, bütün yıldızlar için aynı evre iddiası olmadan verildi.
+- `tr.g07.fen.f7-t04.q015`: Kırmızı devden iki ayrı yapı gösterildi; bulutsudan beyaz cüceye dönüşüm oku kaldırıldı.
+- `tr.g07.fen.f7-t04.q017`: Güneş benzeri yıldızda gaz bulutu ve kalıntı aynı yolun farklı parçaları olarak belirtildi.
+- `tr.g07.fen.f7-t04.q024`: Nötron yıldızı ve kara delik, büyük kütleli yıldızın çekirdek çökmesiyle sınırlı örneklerdir.
+- `tr.g07.fen.f7-t04.q041`: Gözlenen rengin yüzey sıcaklığıyla ilişkisi, benzer gözlem koşullarında belirtildi.
+- `tr.g07.fen.f7-t04.q042`: Renkten yıldızın iç sıcaklığının doğrudan ölçülemediği belirtiliyor.
+- `tr.g07.fen.f7-t04.q046`: Avcı’nın görünür yıldız deseni ile takımyıldızın resmî gök bölgesi ayrıldı.
+- `tr.g07.fen.f7-t04.q047`: Takımyıldızların gökyüzü haritasındaki bölgeler olduğu belirtildi.
+- `tr.g07.fen.f7-t05.q001`: Kendi ışığını yaymanın tek başına her ışık kaynağını yıldız yapmadığı belirtildi.
+- `tr.g07.fen.f7-t05.q043`: Kapsama benzetmesi gerçek fiziksel sınır veya ölçü gibi yorumlanmadı.
+- `tr.g07.fen.f7-t06.q008`: Eğik kuvvette de iş olabileceği için aynı doğrultu zorunluluğu kaldırıldı.
+- `tr.g07.fen.f7-t06.q011`: Kuvvet oku düz, yer değiştirme oku kesikli çizgi ile birbirinden ayrıldı.
+- `tr.g07.fen.f7-t06.q013`: Kuvvet oku düz, yer değiştirme oku kesikli çizgi ile birbirinden ayrıldı.
+- `tr.g07.fen.f7-t06.q014`: Hareketsiz cisme kuvvetin iş yapmaması ile pozitif iş koşulu ayrıldı.
+- `tr.g07.fen.f7-t06.q019`: Kapağın açılma yönü çekme kuvvetinin yönüyle eşleştirildi.
+- `tr.g07.fen.f7-t06.q020`: İşin pozitif olması ile kuvvetin herhangi bir iş yapması ayrıldı.
+- `tr.g07.fen.f7-t06.q021`: Kuvvet oku düz, yer değiştirme oku kesikli çizgi ile birbirinden ayrıldı.
+- `tr.g07.fen.f7-t06.q024`: Kuvvet oku düz, yer değiştirme oku kesikli çizgi ile birbirinden ayrıldı.
+- `tr.g07.fen.f7-t06.q025`: Kuvvet oku düz, yer değiştirme oku kesikli çizgi ile birbirinden ayrıldı.
+- `tr.g07.fen.f7-t06.q027`: Kuvvet oku düz, yer değiştirme oku kesikli çizgi ile birbirinden ayrıldı.
+- `tr.g07.fen.f7-t06.q030`: İdeal makaranın ip yönü yerine cisme uygulanan kuvvet belirtildi.
+- `tr.g07.fen.f7-t06.q039`: Değişkenin izlenen yol değil doğrultusu sabit yer değiştirme olduğu belirtildi.
+- `tr.g07.fen.f7-t06.q047`: Kuvvet yönlerinin hareketle aynı olduğu belirtilerek iş kıyası geçerli kılındı.
+- `tr.g07.fen.f7-t07.q043`: Soru, hızın etkisini tek başına sınamak olarak açıklandı.
+- `tr.g07.fen.f7-t07.q048`: Yayların doğal uzunluktan ölçülen sıkışma miktarları ve esneklik koşulu belirtildi.
+- `tr.g07.fen.f7-t08.q005`: Eş yükseklikteki uç konumlar ortak kesikli çizgiyle belirginleştirildi; ip boyları değişmedi.
+- `tr.g07.fen.f7-t08.q007`: Eş yükseklikteki uç konumlar ortak kesikli çizgiyle belirginleştirildi; ip boyları değişmedi.
+- `tr.g07.fen.f7-t08.q008`: Düşüş doğrultusu ile işaretli top konumları farklı çizgi türlerinde gösterildi.
+- `tr.g07.fen.f7-t08.q015`: Düşüş doğrultusu ile işaretli top konumları farklı çizgi türlerinde gösterildi.
+- `tr.g07.fen.f7-t08.q017`: Yalnız düşey atışta en üst noktada hızın sıfır olabileceği belirtildi.
+- `tr.g07.fen.f7-t08.q018`: Eş yükseklikteki uç konumlar ortak kesikli çizgiyle belirginleştirildi; ip boyları değişmedi.
+- `tr.g07.fen.f7-t08.q019`: Eş yükseklikteki uç konumlar ortak kesikli çizgiyle belirginleştirildi; ip boyları değişmedi.
+- `tr.g07.fen.f7-t08.q032`: Aynı başlangıç ve son kinetik enerjide durma süresi, toplam aktarım miktarını değil hızını ayırır.
+- `tr.g07.fen.f7-t08.q035`: Sürtünme mekanik enerjiyi iç enerjiye dönüştürür; bütün azalma doğrudan çevreye ısı olarak atfedilmez.
+- `tr.g07.fen.f7-t08.q039`: Sürtünme mekanik enerjiyi iç enerjiye dönüştürür; bütün azalma doğrudan çevreye ısı olarak atfedilmez.
+- `tr.g07.fen.f7-t08.q045`: Sürtünme sonucu enerjinin kaybolmadığı, temas eden cisimlerin iç enerjisinin artabileceği açıklandı.
+- `tr.g07.fen.f7-t08.q048`: Eş yükseklikteki uç konumlar ortak kesikli çizgiyle belirginleştirildi; ip boyları değişmedi.
+
+## Ortak etiketler
+
+- `f7-t08.draft.f7-t08.q005.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t08.draft.f7-t08.q007.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t08.draft.f7-t08.q018.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t08.draft.f7-t08.q019.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t08.draft.f7-t08.q048.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t08.draft.f7-t08.q008.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t08.draft.f7-t08.q015.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t06.draft.f7-t06.q011.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t06.draft.f7-t06.q013.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t06.draft.f7-t06.q021.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t06.draft.f7-t06.q024.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t06.draft.f7-t06.q025.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t06.draft.f7-t06.q027.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t04.draft.f7-t04.q015.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t01.alt.031`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t01.alt.044`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t01.alt.057`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t01.alt.070`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t01.alt.079`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t01.alt.092`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t01.alt.102`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t01.alt.115`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t01.alt.124`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t01.alt.133`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t02.draft.f7-t02.q019.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t02.draft.f7-t02.q025.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t02.draft.f7-t02.q031.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t02.draft.f7-t02.q032.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t02.draft.f7-t02.q033.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t02.table.1.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t02.draft.f7-t02.q035.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t02.draft.f7-t02.q038.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t02.draft.f7-t02.q041.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t02.draft.f7-t02.q042.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t02.draft.f7-t02.q043.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t02.draft.f7-t02.q044.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t02.table.2.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t02.draft.f7-t02.q048.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t02.table.3.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t02.table.4.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t03.draft.f7-t03.q001.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t03.draft.f7-t03.q004.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t03.draft.f7-t03.q007.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t03.f7t03.fig05.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t03.draft.f7-t03.q014.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t03.f7t03.fig07.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t03.draft.f7-t03.q018.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t03.f7t03.fig09.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t03.f7t03.fig10.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t03.f7t03.fig11.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t03.f7t03.fig12.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t03.f7t03.fig13.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t03.f7t03.fig14.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t03.draft.f7-t03.q033.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t03.f7t03.fig16.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t03.f7t03.fig17.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t03.f7t03.fig18.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t03.draft.f7-t03.q049.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t03.f7t03.fig20.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t04.draft.f7-t04.q003.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t04.draft.f7-t04.q006.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t04.fig.q009.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t04.draft.f7-t04.q012.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t04.draft.f7-t04.q018.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t04.draft.f7-t04.q020.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t04.draft.f7-t04.q022.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t04.draft.f7-t04.q025.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t04.draft.f7-t04.q027.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t04.draft.f7-t04.q029.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t04.fig.q031.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t04.fig.q034.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t04.fig.q037.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t04.fig.q040.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t04.fig.q042.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t04.fig.q047.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t04.fig.q049.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t05.fig.q003.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t05.draft.f7-t05.q006.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t05.draft.f7-t05.q009.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t05.draft.f7-t05.q013.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t05.fig.q016.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t05.draft.f7-t05.q019.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t05.draft.f7-t05.q023.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t05.fig.q026.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t05.draft.f7-t05.q029.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t05.draft.f7-t05.q033.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t05.fig.q036.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t05.draft.f7-t05.q039.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t05.fig.q043.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t05.draft.f7-t05.q046.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t05.draft.f7-t05.q049.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t06.draft.f7-t06.q016.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t06.draft.f7-t06.q018.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t06.draft.f7-t06.q022.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t06.draft.f7-t06.q029.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t06.tbl.alt.control`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t06.tbl.alt.mixed`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t06.tbl.alt.static`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t06.tbl.alt.motion`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t06.tbl.alt.missing`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.draft.f7-t07.q002.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.draft.f7-t07.q003.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.f7t07.q005.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.draft.f7-t07.q008.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.draft.f7-t07.q011.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.draft.f7-t07.q012.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.draft.f7-t07.q015.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.f7t07.q017.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.draft.f7-t07.q019.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.draft.f7-t07.q021.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.draft.f7-t07.q022.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.draft.f7-t07.q026.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.draft.f7-t07.q027.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.f7t07.q029.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.f7t07.q032.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.draft.f7-t07.q033.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.draft.f7-t07.q037.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.draft.f7-t07.q041.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.draft.f7-t07.q042.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.f7t07.q044.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.draft.f7-t07.q045.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.draft.f7-t07.q046.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.draft.f7-t07.q048.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.draft.f7-t07.q049.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t07.draft.f7-t07.q050.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t08.draft.f7-t08.q001.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t08.q03.tab.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t08.q10.tab.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t08.draft.f7-t08.q011.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t08.draft.f7-t08.q013.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t08.draft.f7-t08.q021.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t08.draft.f7-t08.q023.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t08.q25.tab.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t08.draft.f7-t08.q028.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t08.q31.tab.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t08.q33.tab.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t08.draft.f7-t08.q036.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t08.q39.tab.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t08.draft.f7-t08.q041.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t08.q43.tab.alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `f7-t08.draft.f7-t08.q046.duzeltme.alt`: Çizim etiketi veya alternatif metin güncellendi.
+
+Kaynak: onaylanan v10 taslağı ve canlı paket.
+
+## İçerik doğrulama kaynakları
+
+- [TUA Ax-3](https://tua.gov.tr/tr/haberler/turkiye-nin-ilk-astronotu-uzayda)
+- [Yıldız evreleri](https://science.nasa.gov/universe/stories/quick-reads/the-lives-times-and-deaths-of-stars/)
+- [Takımyıldız tanımı](https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx)
+- [Uzay atığı](https://www.esa.int/Space_Safety/Clean_Space/What_is_space_debris)
+- [İş ve enerji](https://openstax.org/books/college-physics/pages/7-section-summary)
