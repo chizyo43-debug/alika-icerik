@@ -1,7 +1,7 @@
 # AliKa içerik deposu
 
 AliKa uygulamasının ders içeriği: Türkiye ortaokul **5–8. sınıf** soru bankaları ve konu anlatımları (2026–2027 öğretim yılı),
-**LGS 2027 deneme** paketi, **LGS 2028 hazırlık (7. sınıf)** paketleri, **ilkokul (6–10 yaş) görsel etkinlik** paketi ve
+**LGS 2027 deneme** paketi, **LGS 2028 hazırlık (7. sınıf)** paketleri, **ilkokul (6–10 yaş) görsel etkinlik** paketi, **ilkokul yaş paketleri (6–9 yaş)**, **BİLSEM tarzı düşünme soruları** ve
 AliKa TV oyun paketleri; ayrıca **Japonya ortaokul (中学校 1–3 = 7–9. sınıf)** ve **Güney Kore ortaokul (중학교 1–3 = 7–9. sınıf)**
 soru bankaları ve konu anlatımları.
 Eski Türkiye verisi ve eski ülke paketleri kaldırıldı; geçmiş sürümler git geçmişinde durur. Japonya ve Kore paketleri yeni sistemle
@@ -17,6 +17,9 @@ turkiye/7-sinif/lgs-2028-unite-setleri/…           LGS 2028 hazırlık ünite 
 japonya/<N>-sinif/<ders-slug>/<slug>-<N>-<parça>.jsonl  Japonya ders paketleri, 7–9. sınıf (Japonca)
 kore/<N>-sinif/<ders-slug>/<slug>-<N>-<parça>.jsonl     Güney Kore ders paketleri, 7–9. sınıf (Korece)
 ilkokul/gorsel-etkinlikler/<paket>.jsonl          ilkokul görsel etkinlik paketi (dilden bağımsız, visualChoice v3)
+ilkokul/yas/ilk-y<yaş>-<alan>.jsonl                ilkokul yaş paketleri, 6–9 yaş (Question/Note 2.2, Türkçe)
+ilkokul/bilsem/ilk-bilsem.jsonl                   BİLSEM tarzı düşünme soruları, 6–9 yaş (Question/Note 2.2, Türkçe)
+ilkokul/ses/<paket>-ses.zip                      İlkokul anlatım sesleri (narration-assets.json + MP3)
 KATALOG.json                                      paket listesi, soru sayıları, sha256
 dogrulayici/                                      uygulamanın doğrulayıcısı (alika main kopyası) + kalite kapısı
 games/                                            AliKa TV oyun paketleri (Çarkıfelek, İsim Şehir), bkz. games/README.md
@@ -111,6 +114,22 @@ ve «Tabloyu tamamla» (75). Sorular 24 ailede B1–B6 basamaklarına dizilidir.
   Windows'ta kartların gerçek ekran denetimi, ödül akışının cihazda kabulü, çocuk denemesi (4x4 kartlar dahil).
   Paketin Android'de içe aktarımı ve çizimi bir test telefonunda denendi (600/600).
 - Lisans: depodaki öteki içerik paketleri gibi CC BY-NC 4.0 (bu paketin başlığında `license` alanı yoktur).
+
+## İlkokul yaş paketleri ve BİLSEM
+
+Yaşa göre seçilen 57 pakette 2.799 soru vardır. 6+ grubu 849, 7+, 8+ ve 9+ grupları ayrı ayrı 650 soru içerir. Her grupta 50 İngilizce sorusu bu sayıya dahildir. 6+ dil ve okuma etkinliklerinde dört harf grubu paketi ve ayrı bir sessiz noktalama paketi bulunur.
+
+- Yaş seçimi uygulamada yapılır (`setup_wizard.primary_age`, 6–9; 9 = 9 yaş ve üstü). Paket başlığındaki `ageBand`
+  [alt, üst) aralığıdır; `KATALOG.json`'daki `yas` [en küçük, en büyük] yaştır (ör. 6+ paketi `[6, 6]`). Her paketin
+  `grade` alanı yaşın sınıfıdır (6 → 1 … 9 → 4); uygulama ilkokul profilinde yalnız o sınıfın sorularını açar.
+- 21 anlatım arşivinde 6+ sesleri, diğer yaşların İngilizce kayıtları ve BİLSEM sesleri bulunur. Dokuz noktalama sorusu sessizdir. Sesler soru dosyalarından ayrı indirilir.
+- BİLSEM tarzı düşünme paketi site derleyicisinde tamamlanır. Kaynaktaki 200 soru, 200 ek soru ve 600 ortak görsel etkinlik tek pakette birleşir. Toplam 1.000 etkinlikten çocuk başına 600 ortak ve 100 yaşa özel etkinlik seçilir. Kaynak ses arşivi de derlemede 501 kayda tamamlanır. Bunlar resmî tanılama soruları değildir.
+- Kimlikler: paket `tr-ilk-y6-dik`, kayıtlar `tr-ilk-y6-dik-q001` / `-n001` (eski taslak kimliği `sourceRecordId`'de).
+- İnceleme: `ai-verified` (bağımsız kör AI incelemesi + Claude doğrulaması; karar belgesi hash'i `provenance`'ta),
+  `humanReviewed: false`. İkinci paketler (`…2`) ayrı bir Claude oturumunda üretildi ve başka bir Claude oturumunda
+  denetlendi; bağımsız kör inceleme yapılmadı (paket `disclosure` alanında yazar).
+  Yaş yerleşimi editoryaldir, çocuklarla denenmedi (`agePlacement: editorial-not-child-validated`).
+- Uygulama: yaş seçimi, sesli soru ve ilkokul soru süzgeci gerektirir; site kataloğu `requirements.primary` ile ister.
 
 ## Program
 
