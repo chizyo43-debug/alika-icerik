@@ -72,8 +72,13 @@ def ses_paketleri() -> list[Path]:
 
 
 def ses_esi(zip_yolu: Path) -> Path:
-    """ilkokul/ses/ilk-y6-dik-ses.zip → ilkokul/yas/ilk-y6-dik.jsonl"""
-    return KOK / "ilkokul" / "yas" / (zip_yolu.name[: -len("-ses.zip")] + ".jsonl")
+    """Ses ZIP'ini aynı adlı yaş veya BİLSEM soru paketiyle eşleştir."""
+    ad = zip_yolu.name[:-len("-ses.zip")] + ".jsonl"
+    adaylar = [KOK / "ilkokul" / klasor / ad for klasor in SORU_KLASORLERI]
+    bulunan = [p for p in adaylar if p.is_file()]
+    if len(bulunan) > 1:
+        raise ValueError(f"Birden fazla eşleşme: {ad}")
+    return bulunan[0] if bulunan else adaylar[0]
 
 
 def yas_araligi(bas: dict) -> list:

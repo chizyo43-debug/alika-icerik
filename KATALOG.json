@@ -2432,7 +2432,24 @@
    "soru": 50,
    "not": 2,
    "reviewStatus": "ai-verified",
-   "sha256": "826cccfa813800949eb35b7a9ae64c0bb5e9ddce3e90fae01178dfe4e61a409f"
+   "sha256": "be402d462a3902e77e8a5d28a39e0d2c1ff6ce3fb8c53ade6c2b74cf7b76c038"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y6-dik2.jsonl",
+   "paketId": "tr-ilk-y6-dik2",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    6,
+    6
+   ],
+   "sinif": 1,
+   "ders": "Dikkat ve Veri",
+   "baslik": "Dikkat ve Veri 2 (6+ yaş)",
+   "soru": 50,
+   "not": 2,
+   "reviewStatus": "ai-verified",
+   "sha256": "5cd64e1e4bc33c8d9f7d0ee94f20c4a46a9c9596df0ad47bf9d1d47405212609"
   },
   {
    "yol": "ilkokul/yas/ilk-y6-dil.jsonl",
@@ -2452,6 +2469,23 @@
    "sha256": "3e0c98a2c73373af0692f07d5e4b0178819610489d9d75aeea20006fc3d700b3"
   },
   {
+   "yol": "ilkokul/yas/ilk-y6-dil2.jsonl",
+   "paketId": "tr-ilk-y6-dil2",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    6,
+    6
+   ],
+   "sinif": 1,
+   "ders": "Dil ve Okuma",
+   "baslik": "Dil ve Okuma 2 (6+ yaş)",
+   "soru": 41,
+   "not": 2,
+   "reviewStatus": "ai-verified",
+   "sha256": "5f50e8c3e9ffaf9f8352ad8a356b263f93d5b847a62156eb36ae17486c056ff0"
+  },
+  {
    "yol": "ilkokul/yas/ilk-y6-hay.jsonl",
    "paketId": "tr-ilk-y6-hay",
    "tur": "yas",
@@ -2466,7 +2500,41 @@
    "soru": 50,
    "not": 2,
    "reviewStatus": "ai-verified",
-   "sha256": "ee8182a70b7d00701c013c2723ad7053481a0a0203daed2a1f5c283f527a363e"
+   "sha256": "05b0e9eb267f476172905f46cc9fef2be1f40d8b4ba78da284f5451c2867e317"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y6-hay2.jsonl",
+   "paketId": "tr-ilk-y6-hay2",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    6,
+    6
+   ],
+   "sinif": 1,
+   "ders": "Hayat ve Doğa",
+   "baslik": "Hayat ve Doğa 2 (6+ yaş)",
+   "soru": 50,
+   "not": 2,
+   "reviewStatus": "ai-verified",
+   "sha256": "6cc38668f66bdc0d7d7c290ba92f7dce129f1698fc4caaa575f7ea53c8f3ec7a"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y6-ing.jsonl",
+   "paketId": "tr-ilk-y6-ing",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    6,
+    6
+   ],
+   "sinif": 1,
+   "ders": "İngilizce",
+   "baslik": "İlk İngilizcem • Dinle ve bul",
+   "soru": 50,
+   "not": 1,
+   "reviewStatus": "ai-verified",
+   "sha256": "2ac806e67cda9a87053f796b495e48f53a971655082e0909e000898f7cb06fc6"
   },
   {
    "yol": "ilkokul/yas/ilk-y6-man.jsonl",
@@ -2483,7 +2551,41 @@
    "soru": 50,
    "not": 2,
    "reviewStatus": "ai-verified",
-   "sha256": "acce6010f53bcf8c6c83cc135b77808c9296a451de413c2021898b994a07807d"
+   "sha256": "1237f1642b9bdba0f0c8e1cb84ca0d6022378e00c5bf3b7a03bc5cb3a1085b53"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y6-man2.jsonl",
+   "paketId": "tr-ilk-y6-man2",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    6,
+    6
+   ],
+   "sinif": 1,
+   "ders": "Mantık ve Örüntü",
+   "baslik": "Mantık ve Örüntü 2 (6+ yaş)",
+   "soru": 50,
+   "not": 2,
+   "reviewStatus": "ai-verified",
+   "sha256": "adb634e331a09284855138faa39991bad164dd5cc9110817fad1a8c32508d194"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y6-noktalama.jsonl",
+   "paketId": "tr-ilk-y6-noktalama",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    6,
+    6
+   ],
+   "sinif": 1,
+   "ders": "Dil ve Okuma",
+   "baslik": "Noktalama ve büyük harfler (6+ yaş)",
+   "soru": 9,
+   "not": 1,
+   "reviewStatus": "ai-verified",
+   "sha256": "4a136fcfa5f3b1960d9e6d114102c13db9baf2df0d46de1f6e5ff2443b13ad53"
   },
   {
    "yol": "ilkokul/yas/ilk-y6-oku1.jsonl",
@@ -2568,7 +2670,24 @@
    "soru": 50,
    "not": 2,
    "reviewStatus": "ai-verified",
-   "sha256": "45b1f93b48e5584394c1ca991e75f11a16d61efe83799cfc7d099c81933b276c"
+   "sha256": "e25c16c04862b4d3d0554e5e2d18ed54f1a695459dfc8b5d7784d528cdc04d07"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y6-say2.jsonl",
+   "paketId": "tr-ilk-y6-say2",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    6,
+    6
+   ],
+   "sinif": 1,
+   "ders": "Sayı ve İşlem",
+   "baslik": "Sayı ve İşlem 2 (6+ yaş)",
+   "soru": 50,
+   "not": 2,
+   "reviewStatus": "ai-verified",
+   "sha256": "50a0f1eba7ce3f66edd282b6637cecfc49fb3ea8e3faa5f709ee95a66519f745"
   },
   {
    "yol": "ilkokul/yas/ilk-y6-uza.jsonl",
@@ -2585,7 +2704,24 @@
    "soru": 50,
    "not": 2,
    "reviewStatus": "ai-verified",
-   "sha256": "31d95c1b0f779571217065a66393ff83093a577b2cc2e9fc2f1511222a629e88"
+   "sha256": "ee33ac79ec23f2e1ed5e4e1083088033b51ac18364b76f10bc01d5ee70de0044"
+  },
+  {
+   "yol": "ilkokul/yas/ilk-y6-uza2.jsonl",
+   "paketId": "tr-ilk-y6-uza2",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    6,
+    6
+   ],
+   "sinif": 1,
+   "ders": "Şekil ve Uzay",
+   "baslik": "Şekil ve Uzay 2 (6+ yaş)",
+   "soru": 50,
+   "not": 2,
+   "reviewStatus": "ai-verified",
+   "sha256": "76b90433fc6d93acc500ce5bc8931f75d617086ecd0319dd10531f5c19438bf7"
   },
   {
    "yol": "ilkokul/yas/ilk-y7-dik.jsonl",
@@ -2602,7 +2738,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "7f0cb89f573c02561086ca1483a094e06c88d7750f15d2ed55f764557638943d"
+   "sha256": "e70c03905994f85c6db4fa3c1c17e13e53a429625eb4e7e7c7a00791b392a619"
   },
   {
    "yol": "ilkokul/yas/ilk-y7-dik2.jsonl",
@@ -2619,7 +2755,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "2caa329d27d719b56f4cba105b2448dc0615545e9d8b6722d741a67c44c38ff4"
+   "sha256": "01a5e46121e76fff87f04a1b9bc74818f4c4944edacc9cfccf657ef193433734"
   },
   {
    "yol": "ilkokul/yas/ilk-y7-dil.jsonl",
@@ -2636,7 +2772,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "6666651f89561cdb34f57400230da268a54aed558fc2dca59cba48cdc3d8c255"
+   "sha256": "d2cd047c226a0b018a3788489cc2e5240e6084008083e569ff25bc49e918cd67"
   },
   {
    "yol": "ilkokul/yas/ilk-y7-dil2.jsonl",
@@ -2653,7 +2789,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "815c7b884202b7c69cd2a4c9388e167e52900eed1e5ce4abb1fca598a94a7971"
+   "sha256": "b17b8e991e65495c7569dd9f6c08594f48d3921e81cdffab4473e895333bd1f4"
   },
   {
    "yol": "ilkokul/yas/ilk-y7-hay.jsonl",
@@ -2690,6 +2826,23 @@
    "sha256": "672497afbeb7f20ef7500756b7743208dde8399ad01024e4c84012be711bc65b"
   },
   {
+   "yol": "ilkokul/yas/ilk-y7-ing.jsonl",
+   "paketId": "tr-ilk-y7-ing",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    7,
+    7
+   ],
+   "sinif": 2,
+   "ders": "İngilizce",
+   "baslik": "İngilizce (7+ yaş)",
+   "soru": 50,
+   "not": 2,
+   "reviewStatus": "ai-verified",
+   "sha256": "948d10272916ababfaad7f40b5e42ba8b653a9114839ad7dcd261f757802cf73"
+  },
+  {
    "yol": "ilkokul/yas/ilk-y7-man.jsonl",
    "paketId": "tr-ilk-y7-man",
    "tur": "yas",
@@ -2704,7 +2857,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "06a9e7effad123719cbf9e8e3637550728496504e1546fe89b014a57b02bfc13"
+   "sha256": "4cdc76a20cb872e7595ae211f3402e7c85d9fe48020058493b4cab9e214b3212"
   },
   {
    "yol": "ilkokul/yas/ilk-y7-man2.jsonl",
@@ -2721,7 +2874,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "c0539d3a1e868ee852fa49a5a5507b7ddf0161b4acd96b70cd15e19c3bd5fe35"
+   "sha256": "f6761bda3b7a5c2d931914091a8941ea566bcf67def51a62f1cce9da8622d084"
   },
   {
    "yol": "ilkokul/yas/ilk-y7-say.jsonl",
@@ -2738,7 +2891,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "486448fb30cfbd04bd9056f1e22be422d103b79fc1dbdf55383d793f99607da3"
+   "sha256": "a3dbba12ea4246f84b0c363681fcf16367cecf9746dbf2457ebc1954a900bfd9"
   },
   {
    "yol": "ilkokul/yas/ilk-y7-say2.jsonl",
@@ -2755,7 +2908,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "4d95f22e319529b57b4fbd761a0df10472a161063088726ab5fdc32571763d8b"
+   "sha256": "6317588078b56efc0a73178e3efcb722af5d902c0b089413b09fd10a7a541a57"
   },
   {
    "yol": "ilkokul/yas/ilk-y7-uza.jsonl",
@@ -2772,7 +2925,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "9774c3fee399b92431c776a9e082e30c94a9859867de42ceefe702bfd3c6b89c"
+   "sha256": "0e89d4b51537e73273b163dd9a049f86e68b18cda6aec0a356281f3fbe935080"
   },
   {
    "yol": "ilkokul/yas/ilk-y7-uza2.jsonl",
@@ -2789,7 +2942,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "42444af66ee6545ac158ea2d1ffe365b46e0023718f616ffdd6797b9ded3115b"
+   "sha256": "2b4495cc1a7fab5545ecc61e37210961ef57a208f4b7742890835693548205b8"
   },
   {
    "yol": "ilkokul/yas/ilk-y8-dik.jsonl",
@@ -2823,7 +2976,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "b09afa1058b8d2301b0237398261cd066d87337c1fabe45a12319a91c813b1be"
+   "sha256": "54e0a4c2b1cff33e0c9054ec807d9df955b5a7678374f201d182e2b3bd1201fc"
   },
   {
    "yol": "ilkokul/yas/ilk-y8-dil.jsonl",
@@ -2874,7 +3027,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "7ad7001d794345888c428d876367108bef31200ca5f29b3b7c9458b824174f6b"
+   "sha256": "8e1c43170ae75623b4a35b3512f3ffd44be7604f072e2a579934a1ed6a81d3ef"
   },
   {
    "yol": "ilkokul/yas/ilk-y8-hay2.jsonl",
@@ -2894,6 +3047,23 @@
    "sha256": "2f0506010c28b7d31337847eb8e78c6c617ff23dfddf896f8e095813f202a9a1"
   },
   {
+   "yol": "ilkokul/yas/ilk-y8-ing.jsonl",
+   "paketId": "tr-ilk-y8-ing",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    8,
+    8
+   ],
+   "sinif": 3,
+   "ders": "İngilizce",
+   "baslik": "İngilizce (8+ yaş)",
+   "soru": 50,
+   "not": 2,
+   "reviewStatus": "ai-verified",
+   "sha256": "298a5cde00371f8aee5d6b34ecbc6bba308fb25b064bfda4806015a81280e38f"
+  },
+  {
    "yol": "ilkokul/yas/ilk-y8-man.jsonl",
    "paketId": "tr-ilk-y8-man",
    "tur": "yas",
@@ -2908,7 +3078,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "d385aad184aeb335b079d28658af3dee1072b96884719c73c348b2130fa0302d"
+   "sha256": "3347dfe241e0e43345707b8e0e760631db1319a9f527247569d15f23ff33f47b"
   },
   {
    "yol": "ilkokul/yas/ilk-y8-man2.jsonl",
@@ -2942,7 +3112,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "aa50a2e0bbe6cdd54451945e3264cefe8ec11b0612cc48d8ec5143c9d8d1524a"
+   "sha256": "e0af87b5dc6698125d200841d6efda8e3d931ef33c69f3da3b4ada874b8a52ec"
   },
   {
    "yol": "ilkokul/yas/ilk-y8-say2.jsonl",
@@ -2976,7 +3146,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "f9427f26b2c762991eb197935be88f934fd3135c40a1f1b87db4746ebbee2b9d"
+   "sha256": "dda0d8bea41d0680e132a0d9ca2f4b069d966c396237c045e4dba7c8099fb7dd"
   },
   {
    "yol": "ilkokul/yas/ilk-y8-uza2.jsonl",
@@ -2993,7 +3163,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "015f28c3e038faed6f062cf07595f7b3b1eae3f89512ad4652f13402b5578814"
+   "sha256": "7a8535b3e6ba1f51d51027a99683d7daf8c0ef0fe0261c57d454ca9d6d22df01"
   },
   {
    "yol": "ilkokul/yas/ilk-y9-dik.jsonl",
@@ -3010,7 +3180,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "54a029d2e10323576576791e38775eb1d6b90cb76ee5d3af9af23d9d686e50b6"
+   "sha256": "02234468c5b2f886fc498b060ce50d4e02224355f93670d5f7173644005e1055"
   },
   {
    "yol": "ilkokul/yas/ilk-y9-dik2.jsonl",
@@ -3027,7 +3197,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "2d085ba9de072f3ee187e1e770000e9c9fbed78bd820401cfcb6c1b0ac4cc4e9"
+   "sha256": "491c9fe96888fa9f1488bc60fe2936b13892fea72aa2685eee0177ea67369713"
   },
   {
    "yol": "ilkokul/yas/ilk-y9-dil.jsonl",
@@ -3044,7 +3214,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "dfe718ce3a8c0c916bf81c2e1377661035789893831027cb5c8cef499e82f12b"
+   "sha256": "fa9ec087018a1987dd8f1e7ba055b7aa8ff69e6923cfffa600180b96a34a5c3b"
   },
   {
    "yol": "ilkokul/yas/ilk-y9-dil2.jsonl",
@@ -3061,7 +3231,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "14d867220729f9afe8365bed29b87c4c72acabbf41eaafc01474d5705a56c373"
+   "sha256": "307e98f4424d7fd2422a2acc625a0bdfdaf347804faf50460fb18afe81cc087b"
   },
   {
    "yol": "ilkokul/yas/ilk-y9-hay.jsonl",
@@ -3078,7 +3248,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "e04976cf72f58f6b37cb1eb37c5ad24985ca3818a05043b77e9172d4cafc4377"
+   "sha256": "98e3830c9299bd0e3863402ef6142a98326d59829359114533db28f0ae6e8e90"
   },
   {
    "yol": "ilkokul/yas/ilk-y9-hay2.jsonl",
@@ -3098,6 +3268,23 @@
    "sha256": "7adf3c4ce9be13d44f4fa98c9f12f4e5a6be7b888b232a05714cb8983e7bb591"
   },
   {
+   "yol": "ilkokul/yas/ilk-y9-ing.jsonl",
+   "paketId": "tr-ilk-y9-ing",
+   "tur": "yas",
+   "lang": "tr",
+   "yas": [
+    9,
+    9
+   ],
+   "sinif": 4,
+   "ders": "İngilizce",
+   "baslik": "İngilizce (9+ yaş)",
+   "soru": 50,
+   "not": 2,
+   "reviewStatus": "ai-verified",
+   "sha256": "5f85c78a3ffcdc9e55c9f7a3458c3b71e5f8500bfd8306c58eba0c2111772628"
+  },
+  {
    "yol": "ilkokul/yas/ilk-y9-man.jsonl",
    "paketId": "tr-ilk-y9-man",
    "tur": "yas",
@@ -3112,7 +3299,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "1d2bedee11bcd0a5c13d53a5e4f55b5eb76d6cea6fc98b9fb8c5f284c040d636"
+   "sha256": "2b1f308101daa40561ea0f7e6ee672622f5f1b96bb3248c717cfdda5adf1827d"
   },
   {
    "yol": "ilkokul/yas/ilk-y9-man2.jsonl",
@@ -3129,7 +3316,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "49c267d1608a9563d7095c3c7ce65b96559afa8249320612422097dbb185ddb4"
+   "sha256": "b12f3b4d2ed7edad8c87493367d1677838e839c80028c2c6f3d984e4484cce96"
   },
   {
    "yol": "ilkokul/yas/ilk-y9-say.jsonl",
@@ -3180,7 +3367,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "9d15c29d9c77e8c21ffa63ec046d7337e26f6b7be6a2c223e8353ffe0cffe4cb"
+   "sha256": "cb89e56cb793ea912ae4588cf5d4cb58ec044d84ebf1d82d4df75608feae56c0"
   },
   {
    "yol": "ilkokul/yas/ilk-y9-uza2.jsonl",
@@ -3197,7 +3384,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "d321b04507f143c0675e5cbea968ef0a96a949e86b318b2ff7272a6e7e1486cf"
+   "sha256": "bc96db003a80e58422d7b33a435668e40baa7259e7862cfe23adc0e8469c8936"
   },
   {
    "yol": "ilkokul/bilsem/ilk-bilsem.jsonl",
@@ -3214,7 +3401,18 @@
    "soru": 200,
    "not": 8,
    "reviewStatus": "ai-verified",
-   "sha256": "75ad9d760bfaee727bf9aae5573a930774737e5cc22f1f5b1d6dbbb0259af209"
+   "sha256": "7c6c23771fde07092258d5d292884b267a2322f342929ca2805b4194b947f010"
+  },
+  {
+   "yol": "ilkokul/ses/ilk-bilsem-ses.zip",
+   "paketId": "tr-ilk-bilsem",
+   "tur": "narration",
+   "yas": [
+    6,
+    9
+   ],
+   "dosya": 251,
+   "sha256": "accfe5ff1286b64d673c5a7dfaa5dbefa019d305189c0a5f0e5373ed1412c82b"
   },
   {
    "yol": "ilkokul/ses/ilk-y6-dik-ses.zip",
@@ -3224,8 +3422,19 @@
     6,
     6
    ],
-   "dosya": 145,
-   "sha256": "bf3bdacd039b7e47642d4555a019fce368a44a20bdc8306c7132f0cf780b2350"
+   "dosya": 149,
+   "sha256": "5a6db715c65c0abcc69e20792dc467dcfef61ca80b41882b3077e7a19255de64"
+  },
+  {
+   "yol": "ilkokul/ses/ilk-y6-dik2-ses.zip",
+   "paketId": "tr-ilk-y6-dik2",
+   "tur": "narration",
+   "yas": [
+    6,
+    6
+   ],
+   "dosya": 198,
+   "sha256": "18235350a9b0b6442f556c0bff923fd119c552c3046a4a035b58f036f72df752"
   },
   {
    "yol": "ilkokul/ses/ilk-y6-dil-ses.zip",
@@ -3239,6 +3448,17 @@
    "sha256": "945350447e82449569c5e44c4012301077fdc51f5c00a14cfda38a7fe5021679"
   },
   {
+   "yol": "ilkokul/ses/ilk-y6-dil2-ses.zip",
+   "paketId": "tr-ilk-y6-dil2",
+   "tur": "narration",
+   "yas": [
+    6,
+    6
+   ],
+   "dosya": 225,
+   "sha256": "2ffce67fc1435c5a143e02458c872b6a1392e415c87ce59a11f61cb17252eac7"
+  },
+  {
    "yol": "ilkokul/ses/ilk-y6-hay-ses.zip",
    "paketId": "tr-ilk-y6-hay",
    "tur": "narration",
@@ -3246,8 +3466,30 @@
     6,
     6
    ],
-   "dosya": 262,
-   "sha256": "5f9ee948215e4f913fff393a52e5d1d47d33b32252aaae4349a3822d790b493a"
+   "dosya": 264,
+   "sha256": "0278adac03d7f44e2241a3fe3c24a458ab01f2f4bde0714504bc77324498b65e"
+  },
+  {
+   "yol": "ilkokul/ses/ilk-y6-hay2-ses.zip",
+   "paketId": "tr-ilk-y6-hay2",
+   "tur": "narration",
+   "yas": [
+    6,
+    6
+   ],
+   "dosya": 271,
+   "sha256": "e09337fb89c42601099ad9c84fb78f1958b0d3eb8c5af4f07d625f39b8d0ef15"
+  },
+  {
+   "yol": "ilkokul/ses/ilk-y6-ing-ses.zip",
+   "paketId": "tr-ilk-y6-ing",
+   "tur": "narration",
+   "yas": [
+    6,
+    6
+   ],
+   "dosya": 100,
+   "sha256": "47a6cd87b68bfdebeefc474fb2fc4979e095f07fe72ce6a79ab23e64ceca1b13"
   },
   {
    "yol": "ilkokul/ses/ilk-y6-man-ses.zip",
@@ -3258,7 +3500,18 @@
     6
    ],
    "dosya": 190,
-   "sha256": "623db32799af631e47ffb05b018cad4c2752935d6fd88272ed7e486682f287cb"
+   "sha256": "1dbae2ea927c9a12b74c1e7573ffd6b6d4712b6944400ce3d0ef865b99754510"
+  },
+  {
+   "yol": "ilkokul/ses/ilk-y6-man2-ses.zip",
+   "paketId": "tr-ilk-y6-man2",
+   "tur": "narration",
+   "yas": [
+    6,
+    6
+   ],
+   "dosya": 205,
+   "sha256": "633d8e8111106f75093fa33a5ca4bb597184cb7703f18e6dd31ff22740df5939"
   },
   {
    "yol": "ilkokul/ses/ilk-y6-oku1-ses.zip",
@@ -3313,7 +3566,18 @@
     6
    ],
    "dosya": 173,
-   "sha256": "668803b4b54a3b5467f95a47d5723854d20e011e710f1a1fd559b093473e064e"
+   "sha256": "b33cc2f2d0e91cb6607c09029a790507077bdd5c39d4495ed19ea77cac9b072d"
+  },
+  {
+   "yol": "ilkokul/ses/ilk-y6-say2-ses.zip",
+   "paketId": "tr-ilk-y6-say2",
+   "tur": "narration",
+   "yas": [
+    6,
+    6
+   ],
+   "dosya": 221,
+   "sha256": "0d1dc2f5cd0f149987d80df9bf47c50e0c8b607636efe21378e32bf05ea4d948"
   },
   {
    "yol": "ilkokul/ses/ilk-y6-uza-ses.zip",
@@ -3324,7 +3588,51 @@
     6
    ],
    "dosya": 163,
-   "sha256": "424afa653f1b6230aba0935e4a7b80f7708d582953761001b52a7bb0adf85200"
+   "sha256": "18bb539850033fae8ba6bbc321c6575ad931162ac712f1c548331ec380867262"
+  },
+  {
+   "yol": "ilkokul/ses/ilk-y6-uza2-ses.zip",
+   "paketId": "tr-ilk-y6-uza2",
+   "tur": "narration",
+   "yas": [
+    6,
+    6
+   ],
+   "dosya": 258,
+   "sha256": "7b44267eab57e5f6fee81e159f0978bd7c16a66f02b960efd4de2de671d37062"
+  },
+  {
+   "yol": "ilkokul/ses/ilk-y7-ing-ses.zip",
+   "paketId": "tr-ilk-y7-ing",
+   "tur": "narration",
+   "yas": [
+    7,
+    7
+   ],
+   "dosya": 232,
+   "sha256": "7dc98fc966732a9bd37515628b50d7a7300fe160f551e26de17bfda2f2a5d603"
+  },
+  {
+   "yol": "ilkokul/ses/ilk-y8-ing-ses.zip",
+   "paketId": "tr-ilk-y8-ing",
+   "tur": "narration",
+   "yas": [
+    8,
+    8
+   ],
+   "dosya": 258,
+   "sha256": "5fe20bcb1fccdd44cf3734f33e77c06d5e06e1308022276835c53fabe1b19b0c"
+  },
+  {
+   "yol": "ilkokul/ses/ilk-y9-ing-ses.zip",
+   "paketId": "tr-ilk-y9-ing",
+   "tur": "narration",
+   "yas": [
+    9,
+    9
+   ],
+   "dosya": 269,
+   "sha256": "54b2613229814ab66648bba6b712698a9a7b5e559af67d773159fa95e42d8867"
   }
  ]
 }
