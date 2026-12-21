@@ -90,7 +90,7 @@
    "soru": 350,
    "not": 7,
    "reviewStatus": "ai-verified",
-   "sha256": "135028808ef1413a25ab776002b1f13cacff7b802792b39552a59292cacbe75c"
+   "sha256": "e30cf50b298c188ed0f17f8b524d95c8e4343882b6c842944a74533940240bc3"
   },
   {
    "yol": "turkiye/5-sinif/fen-bilimleri/5-sinif-fen-bilimleri-1-donem-b-canlilar.jsonl",
@@ -104,7 +104,7 @@
    "soru": 200,
    "not": 4,
    "reviewStatus": "ai-verified",
-   "sha256": "45817b4385f2d83cf9bd2d2ef1423203133408aa6842c411ae0a1e67f1021d2a"
+   "sha256": "2a7d02b92c9ec2d1e2a0c9cde1175c8287de938bf4939c5ae668a2359054dd1d"
   },
   {
    "yol": "turkiye/5-sinif/fen-bilimleri/5-sinif-fen-bilimleri-2-donem-a-isik-madde.jsonl",
@@ -118,7 +118,7 @@
    "soru": 400,
    "not": 8,
    "reviewStatus": "ai-verified",
-   "sha256": "83ccc0b8ab0edde650278c18cea0c8043709ad74b88f5b40c50684f3df6f4f7f"
+   "sha256": "58a6dc9069f2dc18e805a468ae133e076b635c44ce3fa177d3a8ef931b3a56b3"
   },
   {
    "yol": "turkiye/5-sinif/fen-bilimleri/5-sinif-fen-bilimleri-2-donem-b-elektrik-geri-donusum.jsonl",
@@ -132,7 +132,7 @@
    "soru": 200,
    "not": 4,
    "reviewStatus": "ai-verified",
-   "sha256": "345dfaf43ee1911c8ec233aa369081cdb2c791185a5e4d165f4a9b1864927421"
+   "sha256": "a09405e0cab25041b8c8dd908a410915b487f775bc59e90e3b346a876fc5d662"
   },
   {
    "yol": "turkiye/5-sinif/ingilizce/1-donem-a-school-classroom.jsonl",
@@ -202,7 +202,7 @@
    "soru": 350,
    "not": 8,
    "reviewStatus": "ai-verified",
-   "sha256": "e1ea5daf6c8be6e9fd6a93ae2547fde1af7b150a8669dce42527aebf0e53450c"
+   "sha256": "b4d025210f6779e3b920d144b6eb464bb53aed0dd89e41bd73f4103203b7e6b3"
   },
   {
    "yol": "turkiye/5-sinif/matematik/5-sinif-matematik-1-donem-b-sayilar-geometrik-nicelikler.jsonl",
@@ -216,7 +216,7 @@
    "soru": 300,
    "not": 6,
    "reviewStatus": "ai-verified",
-   "sha256": "c483510474518469c75402cc6918de2260b07e40f497c5a98a2d68e59299cbc7"
+   "sha256": "e8fa7ed2f1f99d751ee0729863afff3dee9d7d522320c3badfa92e1fbcde188b"
   },
   {
    "yol": "turkiye/5-sinif/matematik/5-sinif-matematik-2-donem.jsonl",
@@ -230,7 +230,7 @@
    "soru": 500,
    "not": 10,
    "reviewStatus": "ai-verified",
-   "sha256": "ee73e6b553083e7c03de4c2a91016199b750df8ec36f0a0b45ec199032c0dcb6"
+   "sha256": "e3200e0aeeaa0a45219e5c820d16fe0b8564b819f933179e8a4d6b7c12fbad8f"
   },
   {
    "yol": "turkiye/5-sinif/sosyal-bilgiler/1-donem-a-birlikte-yasamak-evimiz-dunya.jsonl",
@@ -244,7 +244,7 @@
    "soru": 450,
    "not": 9,
    "reviewStatus": "ai-verified",
-   "sha256": "91cece1ffc1837a9f8a60839eff88cfcdf36fb98ee46adac83990355b9f302af"
+   "sha256": "938d9ddcbe35a8d1d579f0b12eca44104db1f4f9a595f8e2ee0bfc477892f554"
   },
   {
    "yol": "turkiye/5-sinif/sosyal-bilgiler/1-donem-b-ortak-mirasimiz.jsonl",
@@ -300,7 +300,7 @@
    "soru": 400,
    "not": 8,
    "reviewStatus": "ai-verified",
-   "sha256": "27c6d65e246be3d11661980709fe6cd5859a22a792a971d4d69d01e59d89d65e"
+   "sha256": "5632aad8d4dee7dce61718cf16bd3c9bc5510c857d4c5490947dbd9c24794b66"
   },
   {
    "yol": "turkiye/5-sinif/turkce/5-sinif-turkce-1-donem-b-duygular.jsonl",
@@ -314,7 +314,7 @@
    "soru": 200,
    "not": 4,
    "reviewStatus": "ai-verified",
-   "sha256": "f9b1d7572fbce33c08aee6db9671146249589d96c9a31a6306da44d061e5a626"
+   "sha256": "235cfcc1937db9a78db5c6d59843b19d19f1f882fc8b278f548f7e86653f09d0"
   },
   {
    "yol": "turkiye/5-sinif/turkce/5-sinif-turkce-2-donem-a-gelenek-iletisim.jsonl",
@@ -384,7 +384,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "9c0cfb9b3414dcc78eef7aa06b92cffbc558b212cfe9a341957d5a3e4da07378"
+   "sha256": "e3caf1cf52da54f30ae304f0b3051be4cebbc23b4622f6045b603d1370027da5"
   },
   {
    "yol": "turkiye/6-sinif/din-kulturu/din-kulturu-6-2-donem.jsonl",
@@ -412,7 +412,7 @@
    "soru": 250,
    "not": 5,
    "reviewStatus": "ai-verified",
-   "sha256": "c756492fe4a37a1716b9cf0ca0e6b86955b4197bdc95f5be38b0acccb1b3dccd"
+   "sha256": "62745474f5754a4120318e26ad7800b8b8af9d1e576b81f2d3d168961aa564a8"
   },
   {
    "yol": "turkiye/6-sinif/fen-bilimleri/fen-bilimleri-6-1-donem-b-canlilar.jsonl",
@@ -426,7 +426,7 @@
    "soru": 450,
    "not": 9,
    "reviewStatus": "ai-verified",
-   "sha256": "5dfddc50e8012ce84fb73911a488ff218227b19290d0b3320063af866f8cbde3"
+   "sha256": "9addc2814ef432f54a5aab0193a404f0b5f66c573f679cf6688d492b8df0de4c"
   },
   {
    "yol": "turkiye/6-sinif/fen-bilimleri/fen-bilimleri-6-1-donem-c-isik.jsonl",
@@ -440,7 +440,7 @@
    "soru": 250,
    "not": 5,
    "reviewStatus": "ai-verified",
-   "sha256": "1894f3055936ddfd4996510b54d87b29d6b0e8b5ad6eecf6868d611c2c98853a"
+   "sha256": "0a484cb0dbb9ceb63930d0bfc924c416d88c409e3d5584f957ea205db9315516"
   },
   {
    "yol": "turkiye/6-sinif/fen-bilimleri/fen-bilimleri-6-2-donem-a-madde.jsonl",
@@ -454,7 +454,7 @@
    "soru": 300,
    "not": 6,
    "reviewStatus": "ai-verified",
-   "sha256": "0f9ed7a6b8f401c7ef8a5fe969a1b9e7acf0d787fb5c9249512fb5b2bef002ef"
+   "sha256": "d779ea6b67a4ec06a11e408463befb1db2f5a5757c257da75a2ae19dead4926c"
   },
   {
    "yol": "turkiye/6-sinif/fen-bilimleri/fen-bilimleri-6-2-donem-b-elektrik-yasam.jsonl",
@@ -468,7 +468,7 @@
    "soru": 250,
    "not": 5,
    "reviewStatus": "ai-verified",
-   "sha256": "d757235bc7c4d037cc462086c4afcb6868172b595d22d06433fc64eb8a09808c"
+   "sha256": "91d38b77fc89d3ac665b3ccdf2779f924d5d23e8242bb1b4b3c5ab726860f730"
   },
   {
    "yol": "turkiye/6-sinif/ingilizce/ingilizce-6-1-donem-a-school-classroom.jsonl",
@@ -496,7 +496,7 @@
    "soru": 300,
    "not": 6,
    "reviewStatus": "ai-verified",
-   "sha256": "8ccca954c1fb0f7094cd95f02464f480a798d5418967b2e152aa006d9a654c3c"
+   "sha256": "d7e8f36088ee173cd0966e9d66cbe1a2e804a16dd39a8531851f5e92b33ad685"
   },
   {
    "yol": "turkiye/6-sinif/ingilizce/ingilizce-6-2-donem-a-neighbourhood-world.jsonl",
@@ -538,7 +538,7 @@
    "soru": 450,
    "not": 9,
    "reviewStatus": "ai-verified",
-   "sha256": "be49460ef12be27ec204537da61acdfabb87eb58930fd54a5f81f0d911eccfb8"
+   "sha256": "94410ba9c387332d943a533e4ccddaf4f3901fdc168f8ec565ec360bfabe8a4b"
   },
   {
    "yol": "turkiye/6-sinif/matematik/matematik-6-1-donem-b-istatistik.jsonl",
@@ -552,7 +552,7 @@
    "soru": 200,
    "not": 4,
    "reviewStatus": "ai-verified",
-   "sha256": "efb4fd683d8a612c0105e8ad620dd30794889b9ad0a6be7e9cca40e54059cd68"
+   "sha256": "0c44fa684d5d4b0d5e4f5ed5230c86b153bb97e6439b7889b3811771ac475912"
   },
   {
    "yol": "turkiye/6-sinif/matematik/matematik-6-2-donem-a-geometrik-sekiller-cebir.jsonl",
@@ -566,7 +566,7 @@
    "soru": 400,
    "not": 8,
    "reviewStatus": "ai-verified",
-   "sha256": "99faf9928d0d9afdcf6e6900353d9044962fcba6c65020397fe1389507d3afb5"
+   "sha256": "f64e509fd98e326f7e1ade18f35c8695c4f78a21f31ac602056c39c98903b109"
   },
   {
    "yol": "turkiye/6-sinif/matematik/matematik-6-2-donem-b-geometrik-nicelikler.jsonl",
@@ -580,7 +580,7 @@
    "soru": 250,
    "not": 5,
    "reviewStatus": "ai-verified",
-   "sha256": "cdef172006076d45e2f76981d2e24525a076742249fb339457963f3d4d7f4901"
+   "sha256": "911a2d5a96aaa8d8e3c0daeb72cafebabd780b2b47accc1579e1ec9fb6b4e142"
   },
   {
    "yol": "turkiye/6-sinif/sosyal-bilgiler/sosyal-bilgiler-6-1-donem-a-birlikte-dunya.jsonl",
@@ -594,7 +594,7 @@
    "soru": 400,
    "not": 8,
    "reviewStatus": "ai-verified",
-   "sha256": "cd959b032810045aa7490a0a4f2ac26a7711933c517660dbf3e41cc18a8eca06"
+   "sha256": "f9bca325d382834410ad6c69453358531cf9d12bcd13f3403071f90063c84149"
   },
   {
    "yol": "turkiye/6-sinif/sosyal-bilgiler/sosyal-bilgiler-6-1-donem-b-ortak-miras.jsonl",
@@ -608,7 +608,7 @@
    "soru": 250,
    "not": 5,
    "reviewStatus": "ai-verified",
-   "sha256": "5080dfb008526a2c624faba02e7a1485dc363333fdde4a5e2ed3a43ccdc6da0f"
+   "sha256": "4bb6b5c4549946c83dca91184b164e9496d9ce6044970c60e3368b5cee46e017"
   },
   {
    "yol": "turkiye/6-sinif/sosyal-bilgiler/sosyal-bilgiler-6-2-donem-a-demokrasi-ekonomi.jsonl",
@@ -622,7 +622,7 @@
    "soru": 400,
    "not": 8,
    "reviewStatus": "ai-verified",
-   "sha256": "6be534b6beac3870c900d859ed85552921c630951f4ebdf44f2427286b47d3ec"
+   "sha256": "93e15eee33e40e36d91a9e4055e7e10fb3dbd653047512d97c179b0432da1433"
   },
   {
    "yol": "turkiye/6-sinif/sosyal-bilgiler/sosyal-bilgiler-6-2-donem-b-teknoloji.jsonl",
@@ -650,7 +650,7 @@
    "soru": 400,
    "not": 8,
    "reviewStatus": "ai-verified",
-   "sha256": "31e1373c529ffb99e7c019d7150c00809e528f703f08b46d458fd32e639586c9"
+   "sha256": "e73c61a24cd5f63645f1c02601a4d21f010b62698e17a08637495bea3ac772b5"
   },
   {
    "yol": "turkiye/6-sinif/turkce/turkce-6-1-donem-b-farkli-dunyalar.jsonl",
@@ -678,7 +678,7 @@
    "soru": 400,
    "not": 8,
    "reviewStatus": "ai-verified",
-   "sha256": "b05b77d4fa4a8d78d19c0e82b0dc60b801e91e9c8df6bcbcde7ceadf9032ac80"
+   "sha256": "3993e0119e2eda9e74ea7733b2d866c2350da7ed4f17f9e2376c75c8a31699f3"
   },
   {
    "yol": "turkiye/6-sinif/turkce/turkce-6-2-donem-b-lider-ruhlar.jsonl",
@@ -706,7 +706,7 @@
    "soru": 50,
    "not": 1,
    "reviewStatus": "ai-verified",
-   "sha256": "2692e6da65135ac6beb221bbba6352a7c25db52b6cc2a1569cd343fbe196b739"
+   "sha256": "b9e0f007b4db2db52a33810aa8ee539f43d720fa8f3412a4799d15f2a44abb95"
   },
   {
    "yol": "turkiye/7-sinif/din-kulturu-ve-ahlak-bilgisi/din-kulturu-ve-ahlak-bilgisi-7-2-donem.jsonl",
@@ -734,7 +734,7 @@
    "soru": 400,
    "not": 8,
    "reviewStatus": "ai-verified",
-   "sha256": "3e04dbcb4618994cbfc65da48a568cbd87fea706c6b8e01f8cafcbd5f5848506"
+   "sha256": "7c3cba4738c88089f4dab61fbbd6726747e99f00bc14eae92ad74b3767614432"
   },
   {
    "yol": "turkiye/7-sinif/fen-bilimleri/fen-bilimleri-7-1-donem-b-sistemler.jsonl",
@@ -748,7 +748,7 @@
    "soru": 450,
    "not": 9,
    "reviewStatus": "ai-verified",
-   "sha256": "7fd363ffcf04a3f11f6b8b627a1a9fdbf4941d3ed51f8349d1d5177dc1766b8e"
+   "sha256": "35af2eed995e189ab294ea59d7c9d2a588a0554ce12ac2ffc6ec63f1ef150cb7"
   },
   {
    "yol": "turkiye/7-sinif/fen-bilimleri/fen-bilimleri-7-1-donem-c-isik.jsonl",
@@ -762,7 +762,7 @@
    "soru": 100,
    "not": 2,
    "reviewStatus": "ai-verified",
-   "sha256": "b93d5649ec6315d42ae22a99edd49696f4ca0803e976b6a3daf31939e2afbffd"
+   "sha256": "be9a0f4fa77255e305406ba0db28c430f931728f73eca7de4d4a754dd297961c"
   },
   {
    "yol": "turkiye/7-sinif/fen-bilimleri/fen-bilimleri-7-2-donem-a-madde.jsonl",
@@ -790,7 +790,7 @@
    "soru": 200,
    "not": 4,
    "reviewStatus": "ai-verified",
-   "sha256": "6ce063b142ebf9090d2c2b811f76dbcd1318360ed87fce91d13e29a1049b1050"
+   "sha256": "927c15038f556eb4c644bd851468531a3309baf00072ca977cd0c11a84548c4d"
   },
   {
    "yol": "turkiye/7-sinif/ingilizce/ingilizce-7-1-donem-a-appearance-sports-biographies.jsonl",
@@ -846,7 +846,7 @@
    "soru": 350,
    "not": 7,
    "reviewStatus": "ai-verified",
-   "sha256": "30057fed3b68860e0df12ab96cda439abcc01e8855475ea90c694bcc53425402"
+   "sha256": "cf175e270a02a6e08e9b375c3d42ce1b00e8187f8a9c70562bab48f8605c23ec"
   },
   {
    "yol": "turkiye/7-sinif/lgs-2028/lgs-2028-din-kulturu-ve-ahlak-bilgisi.jsonl",
@@ -860,7 +860,7 @@
    "soru": 50,
    "not": 5,
    "reviewStatus": "ai-verified",
-   "sha256": "68fdae0ad0013226620f04d942aa27c4259c4004e70715bc0676ddc6c1eb47f9"
+   "sha256": "1aa5645747925b6954134b71a27870e414aca0f13464e6e272e681ce7a7cc39f"
   },
   {
    "yol": "turkiye/7-sinif/lgs-2028/lgs-2028-fen-bilimleri.jsonl",
@@ -888,7 +888,7 @@
    "soru": 50,
    "not": 10,
    "reviewStatus": "ai-verified",
-   "sha256": "3ae074e8a27f8eaae77cd570bb6849783208535ccf947422f716e16cc229e2e6"
+   "sha256": "5713ba4b62a017c3a95480dbe8079d02e478a002f72844b1455206a4e5840cb4"
   },
   {
    "yol": "turkiye/7-sinif/lgs-2028/lgs-2028-matematik.jsonl",
@@ -972,7 +972,7 @@
    "soru": 60,
    "not": 10,
    "reviewStatus": "ai-verified",
-   "sha256": "4e7e6e1fa58a3335eb089505700e3172553c046af19facdab2852b90ae84f583"
+   "sha256": "d475c9a681de9c262cb40bef44e0c72951ba973c1c5eaebee8d2523b684d6de5"
   },
   {
    "yol": "turkiye/7-sinif/lgs-2028-unite-setleri/lgs-2028-unite-setleri-matematik.jsonl",
@@ -1000,7 +1000,7 @@
    "soru": 48,
    "not": 6,
    "reviewStatus": "ai-verified",
-   "sha256": "15792c8736b25d0ea98ffbaaff2e99ffe2b44b1135e53d3bff715c5474955707"
+   "sha256": "3e171c5938fff6d16d0726aa82ab558e2e8b4b6491029350fe07511104a8088d"
   },
   {
    "yol": "turkiye/7-sinif/lgs-2028-unite-setleri/lgs-2028-unite-setleri-turkce.jsonl",
@@ -1028,7 +1028,7 @@
    "soru": 300,
    "not": 6,
    "reviewStatus": "ai-verified",
-   "sha256": "ad3e6faa8c44bb8e14b177d56f79163dfdfce0722e30faa69f8ab88495785b48"
+   "sha256": "30985c955b6e65e69c3024dbe331139d06d8f4659c1edaffd6bdab2db9e4dd79"
   },
   {
    "yol": "turkiye/7-sinif/matematik/matematik-7-1-donem-b-cisimler.jsonl",
@@ -1042,7 +1042,7 @@
    "soru": 400,
    "not": 8,
    "reviewStatus": "ai-verified",
-   "sha256": "2f6d1af1aca9a9f2f51cf51a9ea56c0a5d431e01e1152109060815c4e0f03956"
+   "sha256": "0630bd67ec266a1df004d0ad19167f1baf2c487935970347ce21db6157f9421b"
   },
   {
    "yol": "turkiye/7-sinif/matematik/matematik-7-1-donem-c-istatistik-donusum.jsonl",
@@ -1056,7 +1056,7 @@
    "soru": 350,
    "not": 7,
    "reviewStatus": "ai-verified",
-   "sha256": "6fc2ca65958e1fbad099db21dba19cbd665b8917ec5c487d0d7aba60ee84abb4"
+   "sha256": "7f65f2d4c25e030fb6589630782945c98ea6c18ebe894bb801cfdece2e164e05"
   },
   {
    "yol": "turkiye/7-sinif/matematik/matematik-7-1-donem-d-ucgen.jsonl",
@@ -1070,7 +1070,7 @@
    "soru": 100,
    "not": 2,
    "reviewStatus": "ai-verified",
-   "sha256": "efbcb89aacdd6c51846fd87c8ddd6a171e549ec9c9a5d2775344cb063f52eda7"
+   "sha256": "fcef8abd27faa49b3faf505944e90366ca77374353e74c70f7773c9789adb030"
   },
   {
    "yol": "turkiye/7-sinif/matematik/matematik-7-2-donem-a-oran-olasilik.jsonl",
@@ -1084,7 +1084,7 @@
    "soru": 400,
    "not": 8,
    "reviewStatus": "ai-verified",
-   "sha256": "09821b4cc8c21558a69c079c722aa49bb935bd75331ad015cce5340a6d6eb71c"
+   "sha256": "ac1b046ba22a075a196bcde4dcdce8f81403f11b2339f7501b93e8e998bf272c"
   },
   {
    "yol": "turkiye/7-sinif/matematik/matematik-7-2-donem-b-cebir.jsonl",
@@ -1098,7 +1098,7 @@
    "soru": 350,
    "not": 7,
    "reviewStatus": "ai-verified",
-   "sha256": "60e85a5f60660e761937ce515838035d496de1d96cfc6f23a98019771dc0d528"
+   "sha256": "e7d29de42a4631b64ed7ecbfeb20d91865a2d590df447f153e93cb0defa5cdcc"
   },
   {
    "yol": "turkiye/7-sinif/matematik/matematik-7-2-donem-c-alan.jsonl",
@@ -1112,7 +1112,7 @@
    "soru": 300,
    "not": 6,
    "reviewStatus": "ai-verified",
-   "sha256": "cc525da8cebd7ceed0bf3f320a8aad9468e2c18390a192e57bdc4960eb85292d"
+   "sha256": "ab60846d5c89bd6bc6865d504b0328ff557d5483fa91b8bc63034c3f1cc731cc"
   },
   {
    "yol": "turkiye/7-sinif/sosyal-bilgiler/sosyal-bilgiler-7-1-donem-a-birlikte-dunya.jsonl",
@@ -1168,7 +1168,7 @@
    "soru": 200,
    "not": 4,
    "reviewStatus": "ai-verified",
-   "sha256": "3c575e679b0464aa253a05a0b928167a8521af0a9c7c086876d2e3724ee2a4bb"
+   "sha256": "802983498d719417fb10d3f23805e1895185058e410e4d369362aafdfbc1caa9"
   },
   {
    "yol": "turkiye/7-sinif/teknoloji-ve-tasarim/teknoloji-ve-tasarim-7-1-donem.jsonl",
@@ -1224,7 +1224,7 @@
    "soru": 200,
    "not": 4,
    "reviewStatus": "ai-verified",
-   "sha256": "a043801db61de50bf0f9a111325e254412f0d0ba7ea2b20b95e7e40e6b2d6b69"
+   "sha256": "5b1e0b48bf37e2747ce61191b25ecd56b5223a1331854ab6101a22f9e39d1ebc"
   },
   {
    "yol": "turkiye/7-sinif/turkce/turkce-7-2-donem-a-sanat-okuma.jsonl",
@@ -1252,7 +1252,7 @@
    "soru": 200,
    "not": 4,
    "reviewStatus": "ai-verified",
-   "sha256": "c056a931d91aca41968d5329c1eaf51731623ea83873f2078ab17e43c1ffbc8a"
+   "sha256": "7920d28bb1b3481f563f18a94b60b7c5b91b15a0198abd615ab1ec87c44525ef"
   },
   {
    "yol": "turkiye/8-sinif/din-kulturu-ve-ahlak-bilgisi/din-kulturu-ve-ahlak-bilgisi-8-1-donem.jsonl",
@@ -1322,7 +1322,7 @@
    "soru": 500,
    "not": 10,
    "reviewStatus": "ai-verified",
-   "sha256": "df5e600838b10ec4b5b8c29c9a447e4bae30e910e1bb4daee976bdc37b6f6701"
+   "sha256": "1fda752cc74e7afa9387e0c1be307eb5b04c1ae1a83ee2562f4e54ebdd8a4e7f"
   },
   {
    "yol": "turkiye/8-sinif/fen-bilimleri/fen-bilimleri-8-2-donem-b.jsonl",
@@ -1378,7 +1378,7 @@
    "soru": 500,
    "not": 10,
    "reviewStatus": "ai-verified",
-   "sha256": "4c1421f1e2c04178cb9618a216ca27fd931baaa9135220fa0f161ed24c2e50a1"
+   "sha256": "c477be2d5b3f81e7f197d14480236e58ad57e7d0eec25652030a75238f8207ac"
   },
   {
    "yol": "turkiye/8-sinif/ingilizce/ingilizce-8-2-donem-b.jsonl",
@@ -1392,7 +1392,7 @@
    "soru": 150,
    "not": 3,
    "reviewStatus": "ai-verified",
-   "sha256": "2ba5de792790fc4fe89d452c944cab5102ba252b2a669d3532ae2f8476292ab1"
+   "sha256": "4c8784837f06c0c12a7a32622f535c975397bc3b445e5503a6931deefb5daf26"
   },
   {
    "yol": "turkiye/8-sinif/inkilap-tarihi/inkilap-tarihi-8-1-donem-a.jsonl",
@@ -1406,7 +1406,7 @@
    "soru": 500,
    "not": 10,
    "reviewStatus": "ai-verified",
-   "sha256": "d078331411f58296c64f27912c96054c73f047c30d61439b5d5f0c244ece7e27"
+   "sha256": "5ac7200d3d3cc191c4d34fe37f15cb903b2cca75761391e48ca59cc61da25480"
   },
   {
    "yol": "turkiye/8-sinif/inkilap-tarihi/inkilap-tarihi-8-1-donem-b.jsonl",
@@ -1420,7 +1420,7 @@
    "soru": 300,
    "not": 6,
    "reviewStatus": "ai-verified",
-   "sha256": "b5c7a19f4d67490a9e32af77fcd55bd3b5e3669d3a814a97abce38bc2c32446f"
+   "sha256": "8fdf851a3471c89978df4bf97d48aa1ae9f495950b9365a0f1f8b78cf7b9527c"
   },
   {
    "yol": "turkiye/8-sinif/inkilap-tarihi/inkilap-tarihi-8-2-donem-a.jsonl",
@@ -1476,7 +1476,7 @@
    "soru": 200,
    "not": 7,
    "reviewStatus": "ai-verified",
-   "sha256": "b3fe7e38c3e92180716d835b720340463083ae31432b3069fd908646b7b1e043"
+   "sha256": "67baa659ee47b100c47209135ac33e189a3eec6fe989192a78eab9c9bb67d659"
   },
   {
    "yol": "turkiye/8-sinif/lgs-2027/lgs-2027-ingilizce.jsonl",
@@ -1490,7 +1490,7 @@
    "soru": 100,
    "not": 9,
    "reviewStatus": "ai-verified",
-   "sha256": "ba52989dd03cd5b2ba93fa7b690a0ccc7e480900fc57fc99fd1f89d2268748df"
+   "sha256": "a71b7ce1c41fa33aa8ee9177679355e4137516d262ac6a1e1e18570f1340ff5d"
   },
   {
    "yol": "turkiye/8-sinif/lgs-2027/lgs-2027-inkilap-tarihi.jsonl",
@@ -1518,7 +1518,7 @@
    "soru": 200,
    "not": 12,
    "reviewStatus": "ai-verified",
-   "sha256": "b442f17d83b4b72e685224c9216e4d98dd7b3c1b7b6c84fdcbef94f1859ff90c"
+   "sha256": "f38fea3826a37aa1af86741adb25742fc7bd3540a16e7edb81b812eec650690d"
   },
   {
    "yol": "turkiye/8-sinif/lgs-2027/lgs-2027-turkce.jsonl",
@@ -1532,7 +1532,7 @@
    "soru": 200,
    "not": 8,
    "reviewStatus": "ai-verified",
-   "sha256": "e983d9b73a0611c1ea76351947cf74dc93252bcd1895ea8cd22d8f2df5ab29c1"
+   "sha256": "1df132f98740589a4f99a2d8e93ce31e7135ff7cefde4168c1c0ff178c810c1b"
   },
   {
    "yol": "turkiye/8-sinif/matematik/matematik-8-1-donem-a.jsonl",
@@ -1546,7 +1546,7 @@
    "soru": 350,
    "not": 7,
    "reviewStatus": "ai-verified",
-   "sha256": "5e6bbeb6c8b1f7a1b5071966ab7ac79876159816a33489a00bd9d1504f6faee8"
+   "sha256": "45821aef20d2a09bc09a753c26763fbcef959a5b835bb32bf05cea3e7d8a3b9c"
   },
   {
    "yol": "turkiye/8-sinif/matematik/matematik-8-1-donem-b.jsonl",
@@ -1560,7 +1560,7 @@
    "soru": 300,
    "not": 6,
    "reviewStatus": "ai-verified",
-   "sha256": "040ba6b44fbfc759a705fa7f20fba66d9e9843b703fc6011fdd4cbc6c8b2c1aa"
+   "sha256": "d50f050c61cee5393222aca8e84117b0c97c033ce677c7c9001cdd03278ee0b9"
   },
   {
    "yol": "turkiye/8-sinif/matematik/matematik-8-2-donem-a.jsonl",
@@ -1574,7 +1574,7 @@
    "soru": 400,
    "not": 8,
    "reviewStatus": "ai-verified",
-   "sha256": "12a3ef15342ddd6ce4fccd256ca3f72e11b8f84ba2040325030d08d20ec93bc5"
+   "sha256": "41d4792dd289810df66c550f31cf6f3eaab3ceb1a063676274a38226fbbd71f7"
   },
   {
    "yol": "turkiye/8-sinif/matematik/matematik-8-2-donem-b.jsonl",
@@ -1588,7 +1588,7 @@
    "soru": 350,
    "not": 7,
    "reviewStatus": "ai-verified",
-   "sha256": "32c3db6d33986d023e9b853aaa58dd870c4937c35ff564ffbeb9714fcca64a50"
+   "sha256": "662e10adb1160ec4b1f235892e5507d75626f66be2ad40a503cffbb0c7fc0691"
   },
   {
    "yol": "turkiye/8-sinif/teknoloji-ve-tasarim/teknoloji-ve-tasarim-8-1-donem.jsonl",

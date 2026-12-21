@@ -1336,9 +1336,9 @@ def solid_drawing(fig: dict) -> dict:
         gorunum = fig.get("view")
         if gorunum in KATI_GORUNUM:
             # 1.6 dik görünüm: o yönden görülen birim kareler; derinlik birleşir. Sağdan bakınca
-            # ön (z=0) sağda, soldan bakınca solda; üstten bakınca ön aşağıdadır.
+            # ön (z=0) solda, soldan bakınca sağda; üstten bakınca ön aşağıdadır.
             hucre = {"front": lambda x, y, z: (x, y), "top": lambda x, y, z: (x, z),
-                     "right": lambda x, y, z: (-z - 1, y), "left": lambda x, y, z: (z, y)}[gorunum]
+                     "right": lambda x, y, z: (z, y), "left": lambda x, y, z: (-z - 1, y)}[gorunum]
             for u, v in sorted({hucre(*k) for k in kupler}, key=lambda q: (q[1], q[0])):
                 yuzler.append(([(u, v), (u + 1, v), (u + 1, v + 1), (u, v + 1)], "blue-soft"))
             return {"faces": yuzler, "lines": [], "labels": [], "dots": []}

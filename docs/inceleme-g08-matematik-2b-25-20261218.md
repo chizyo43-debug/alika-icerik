@@ -1,0 +1,174 @@
+# 8. sınıf Matematik 2. dönem B — onaylı yirmi beş düzeltme
+
+18 Aralık 2026. Kullanıcı onayı: 8. sınıf Matematik 2. dönem B paketindeki taslakta gösterilen 25 düzeltme ve 138 görsel metninin yayını. Kaynak: v11; yeni sürüm: v15. Düzeltme taslağı SHA-256: `6b536be2af54d4786afd3a3f66f94c66d179ef997fdd04977cacb8c1cc7b6ae8`.
+
+Yedi konu başlığında 350 soru tarandı. Soru ve not kimlikleri ile doğru seçenek sıraları korunmuştur. Üç grafik ve 133 alternatif metin ve beş görsel başlığı güncellendi. Düzeltilen 350 soruluk taslak gerçek Windows kaynak kodu içe aktarıcısında ve soru önizleme ekranında doğrulandı. Yedi konu notu korunmuştur. İnceleme yapay zekâ ile yapılmıştır; insan incelemesi değildir.
+
+- `tr.g08.mat.m8-t22.q017`: Merdiven ile duvar ve düz zemin arasındaki ilişki sadeleştirildi.
+- `tr.g08.mat.m8-t22.q021`: En kısa yolun gölet kıyısında herhangi bir noktaya değil, aynı varış noktasına gittiği belirtildi.
+- `tr.g08.mat.m8-t22.q022`: 12 m’nin düz zemindeki iki dip nokta arasındaki uzaklık olduğu belirtildi.
+- `tr.g08.mat.m8-t22.q044`: “Dik basamaklar” yerine hangi parçaların çizildiği açıklandı.
+- `tr.g08.mat.m8-t23.q005`: Eşliğin zaten benzerliği gerektirdiği açıklamada korundu; kökte tekrarlı ifade kaldırıldı.
+- `tr.g08.mat.m8-t23.q044`: Her kenarın uzunluğunu iki katına çıkarmakla yalnız bir yönde büyütmek ayrıldı.
+- `tr.g08.mat.m8-t23.q046`: Açıklamada 4/3 ile 3/2’nin hangi şekillere ait olduğu ayrıldı.
+- `tr.g08.mat.m8-t23.q047`: Bir dikdörtgenin tek kenarı değil, bir kenar uzunluğu değiştirilir; bunun karşılıklı iki kenara uygulandığı açıklandı.
+- `tr.g08.mat.m8-t24.q002`: Sınırdaki verilen nokta ve etiket için grafiğe bir kare boşluk eklendi.
+- `tr.g08.mat.m8-t24.q008`: Sınırdaki verilen nokta ve etiket için grafiğe bir kare boşluk eklendi.
+- `tr.g08.mat.m8-t24.q030`: Her iki yöndeki hareketin en küçük pozitif tam sayı miktarlarının istendiği belirtildi.
+- `tr.g08.mat.m8-t24.q039`: “Aynı doğrultu” yerine aynı yön ve aynı uzaklık birlikte vurgulandı.
+- `tr.g08.mat.m8-t24.q044`: Döndürülme tahmini yerine neden öteleme olmadığı noktaların hareketleriyle gösterildi.
+- `tr.g08.mat.m8-t25.q027`: Sınırdaki verilen nokta ve etiket için grafiğe bir kare boşluk eklendi.
+- `tr.g08.mat.m8-t25.q028`: Bir yansımanın diklik tanımı yalnız eşit uzaklık koşuluna dayandırılmadı.
+- `tr.g08.mat.m8-t25.q041`: Ara görüntü verilmediği için mutlak bir sıra sorulmadı; seçenekler arasından uygun işlemin seçildiği belirtildi.
+- `tr.g08.mat.m8-t26.q018`: “Aynı kenar”ın dikdörtgen şeridin üst tarafı olduğu açıklandı.
+- `tr.g08.mat.m8-t26.q050`: Silindir oluştururken hangi kenarların birleştiği açıkça belirtildi.
+- `tr.g08.mat.m8-t27.q026`: 60 litrelik sürahi yerine ölçülere uygun silindir biçimli depo kullanıldı.
+- `tr.g08.mat.m8-t27.q035`: Dairenin karenin dört kenarına teğet olduğu belirtildi.
+- `tr.g08.mat.m8-t27.q037`: Soruda bir kabul aralığı verilmediği için seçenekler yaklaşık gerçek hacimle karşılaştırıldı.
+- `tr.g08.mat.m8-t28.q008`: Tepeden köşelere eşit uzaklık bu sorudaki kare taban için gerekçelendirildi.
+- `tr.g08.mat.m8-t28.q018`: Verilen sebebin kökte tekrarlanması kaldırıldı; öğrenci şekilden teşhis eder.
+- `tr.g08.mat.m8-t28.q041`: Ölçekli olmayan çizime bakarak yay uzunluğu kestirmek yerine iki uzunluk verildi.
+- `tr.g08.mat.m8-t28.q048`: Ölçekli olmayan çizime tahmin yüklemek yerine kare ve üçgenlerin uyumlu ölçüleri verildi.
+
+## Ortak etiketler
+
+- `m8-t22.m8-t22-q043-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t22.m8-t22-q044-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t22.m8-t22-q045-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t22.m8-t22-q046-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t23.m8-t23-q001-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t23.m8-t23-q002-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t23.m8-t23-q003-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t23.m8-t23-q004-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t23.m8-t23-q005-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t23.m8-t23-q006-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t23.m8-t23-q008-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t23.m8-t23-q023-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t23.m8-t23-q024-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t23.m8-t23-q025-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t23.m8-t23-q026-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t23.m8-t23-q030-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t23.m8-t23-q034-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t23.m8-t23-q037-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t23.m8-t23-q043-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t23.m8-t23-q044-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t23.m8-t23-q045-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t23.m8-t23-q046-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t23.m8-t23-q047-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t23.m8-t23-q048-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q001-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q002-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q003-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q004-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q005-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q006-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q007-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q008-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q011-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q012-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q013-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q014-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q015-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q016-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q017-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q018-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q019-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q020-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q021-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q022-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q023-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q024-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q025-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q026-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q027-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q028-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q029-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q030-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q031-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q032-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q033-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q034-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q035-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q036-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q037-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q038-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q043-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q044-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q045-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t24.m8-t24-q046-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q001-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q002-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q003-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q004-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q005-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q006-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q007-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q008-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q009-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q010-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q011-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q012-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q013-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q014-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q015-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q016-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q017-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q018-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q019-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q020-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q021-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q022-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q023-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q024-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q025-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q026-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q027-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q028-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q029-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q030-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q033-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q034-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q035-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q036-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q037-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q038-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q039-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q040-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q041-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q042-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q043-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q044-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q045-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q046-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q047-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t25.m8-t25-q048-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t22.m8-t22-q043-caption`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t22.m8-t22-q044-caption`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t22.m8-t22-q045-caption`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t22.m8-t22-q046-caption`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t26.m8-t26-q002-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t26.m8-t26-q006-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t26.m8-t26-q008-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t26.m8-t26-q014-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t26.m8-t26-q015-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t26.m8-t26-q016-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t26.m8-t26-q019-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t26.m8-t26-q022-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t26.m8-t26-q025-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t26.m8-t26-q026-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t26.m8-t26-q027-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t26.m8-t26-q028-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t26.m8-t26-q029-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t26.m8-t26-q035-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t26.m8-t26-q036-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t26.m8-t26-q037-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t26.m8-t26-q039-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t26.m8-t26-q041-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t26.m8-t26-q042-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t26.m8-t26-q046-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t27.m8-t27-q026-caption`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t27.m8-t27-q026-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t28.m8-t28-q041-alt`: Çizim etiketi veya alternatif metin güncellendi.
+- `m8-t28.m8-t28-q048-alt`: Çizim etiketi veya alternatif metin güncellendi.
+
+Kaynak: onaylanan v11 taslağı ve canlı paket.
