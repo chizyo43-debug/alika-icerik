@@ -1490,7 +1490,7 @@
    "soru": 500,
    "not": 10,
    "reviewStatus": "ai-verified",
-   "sha256": "df7693bb4c99955fd266213bf170c0c9440275bca4b408e3864e52ceed94c9c5"
+   "sha256": "d8de149648d08e851e277b3f5f9b5913eef101900048534325a29288329e5ebf"
   },
   {
    "yol": "turkiye/8-sinif/ingilizce/ingilizce-8-1-donem-b.jsonl",
@@ -1504,7 +1504,7 @@
    "soru": 150,
    "not": 3,
    "reviewStatus": "ai-verified",
-   "sha256": "2b4cbdff079ccf8e737ae3dac630d40fb13d2eaf218af3d7922c4597cbf62ff2"
+   "sha256": "b621f002d63659f12bcb2377186ae831a7cab6996b23fea180779fd35ea848ec"
   },
   {
    "yol": "turkiye/8-sinif/ingilizce/ingilizce-8-2-donem-a.jsonl",
@@ -1518,7 +1518,7 @@
    "soru": 500,
    "not": 10,
    "reviewStatus": "ai-verified",
-   "sha256": "c477be2d5b3f81e7f197d14480236e58ad57e7d0eec25652030a75238f8207ac"
+   "sha256": "32c1bd11a363027a579effd0e8d63e3f60de441f8fdbd9baced2d265466037e1"
   },
   {
    "yol": "turkiye/8-sinif/ingilizce/ingilizce-8-2-donem-b.jsonl",
@@ -1532,7 +1532,7 @@
    "soru": 150,
    "not": 3,
    "reviewStatus": "ai-verified",
-   "sha256": "4c8784837f06c0c12a7a32622f535c975397bc3b445e5503a6931deefb5daf26"
+   "sha256": "f56684fc8fc26c5a1fd5400fcf542c0310308e9213becfca7075f19baf3441f7"
   },
   {
    "yol": "turkiye/8-sinif/inkilap-tarihi/inkilap-tarihi-8-1-donem-a.jsonl",
